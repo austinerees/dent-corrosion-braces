@@ -1,0 +1,423 @@
+{
+ "ok": false, 
+ "bodies": [
+  "END_A", 
+  "END_B", 
+  "MID", 
+  "INDENTER"
+ ], 
+ "cfg": {
+  "fine_steps": 30, 
+  "Pu_over_Py_test": 0.46139999999999998, 
+  "bow_table_mm": 5.8, 
+  "OD_mm": 50.980000000000004, 
+  "tag": "RT_restart", 
+  "fy_MPa": 504.0, 
+  "dent_tol": 0.5, 
+  "Ri_mm": 24.28, 
+  "bow_mm": 5.2244, 
+  "mid_size_mm": 6.3725000000000005, 
+  "Rref_mm": 24.885, 
+  "target_mm": 6.2213, 
+  "travel_mm": 8.949999999999999, 
+  "n_around": 24, 
+  "L_mm": 1000.0, 
+  "shorten_mm": 3.803774, 
+  "zone_D": 2.5, 
+  "indenter_size_mm": 4.0, 
+  "cases": [
+   {
+    "id": "RT_again", 
+    "shorten_mm": 3.8041543774
+   }
+  ], 
+  "indenter_R_mm": 5.098000000000001, 
+  "steel": "TEST_NEAR_FLAT", 
+  "t_mm": 1.21, 
+  "E_MPa": 212000.0, 
+  "end_size_mm": 14.0, 
+  "align_tol": 0.20000000000000001, 
+  "mu": 0.20000000000000001
+ }, 
+ "dent_over_target": 1.0607268577306994, 
+ "travel_mm": 8.949999999999999, 
+ "elements": 2409, 
+ "quads": 2256, 
+ "nodes": 2441, 
+ "ns_log": [
+  [
+   "BOTTOM_LINE", 
+   93, 
+   93, 
+   0, 
+   0
+  ], 
+  [
+   "Z_NODE", 
+   1, 
+   1, 
+   0, 
+   0
+  ], 
+  [
+   "TOP_A", 
+   38, 
+   38, 
+   0, 
+   0
+  ], 
+  [
+   "TOP_B", 
+   38, 
+   38, 
+   0, 
+   0
+  ]
+ ], 
+ "contact_state": "FullyDefined", 
+ "asymmetry_mm": 0.032200000000000457, 
+ "tries": [
+  [
+   8.949999999999999, 
+   6.5991, 
+   117.8287353515625
+  ]
+ ], 
+ "state": "Solved", 
+ "nodes_before_merge": 2441, 
+ "support_methods": [
+  "Activate", 
+  "GetActivateAtLoadStep", 
+  "GetActivateAtLoadStepBC", 
+  "GetComponentActivateAtLoadStep", 
+  "GetComponentActivateAtLoadStepBC", 
+  "SetActivateAtLoadStep", 
+  "SetActivateAtLoadStepBC", 
+  "SetComponentActivateAtLoadStep", 
+  "SetComponentActivateAtLoadStepBC", 
+  "Activate", 
+  "GetActivateAtLoadStep", 
+  "GetActivateAtLoadStepBC", 
+  "GetComponentActivateAtLoadStep", 
+  "GetComponentActivateAtLoadStepBC", 
+  "SetActivateAtLoadStep", 
+  "SetActivateAtLoadStepBC", 
+  "SetComponentActivateAtLoadStep", 
+  "SetComponentActivateAtLoadStepBC"
+ ], 
+ "permanent_dent_mm": 6.5991, 
+ "normals_out_in": [
+  2256, 
+  0
+ ], 
+ "triangles": 0, 
+ "final_over_peak": 0.51925599937918565, 
+ "mesh_line_error": {
+  "z_mm": 0.10602295081247484, 
+  "angle_deg": 0.027459927027972952
+ }, 
+ "n_bottom": 95, 
+ "active": [
+  [
+   "Nodal Displacement", 
+   true, 
+   true, 
+   false
+  ], 
+  [
+   "Nodal Displacement 2", 
+   true, 
+   true, 
+   false
+  ], 
+  [
+   "Nodal Displacement 3", 
+   true, 
+   true, 
+   false
+  ], 
+  [
+   "Nodal Displacement 4", 
+   true, 
+   true, 
+   false
+  ], 
+  [
+   "Remote Displacement 2", 
+   false, 
+   false, 
+   true
+  ], 
+  [
+   "Remote Displacement 3", 
+   false, 
+   false, 
+   true
+  ]
+ ], 
+ "indenter_force_Y_t1": "-7682.2056678099179 [N]", 
+ "indenter_force_Y_t2": "0 [N]", 
+ "restart_settings": [
+  "Manual", 
+  "All", 
+  "Last", 
+  "Yes"
+ ], 
+ "shape": {
+  "end": {
+   "diameter_change_mm": -7.113900000000001, 
+   "bottom_line_move_mm": -23.518, 
+   "bottom_line_move_at_s_over_D": -4.5733000229753404e-14, 
+   "diameter_change_at_s_over_D": -4.5733000229753404e-14
+  }, 
+  "peak": {
+   "diameter_change_mm": -1.0265000000000004, 
+   "bottom_line_move_mm": -6.1334, 
+   "bottom_line_move_at_s_over_D": -4.5733000229753404e-14, 
+   "diameter_change_at_s_over_D": -4.5733000229753404e-14
+  }
+ }, 
+ "peak_over_Py": 0.43296014725396897, 
+ "messages": [
+  [
+   "Warning", 
+   "Large deformation effects are active which may have invalidated some of your applied supports such as displacement, cylindrical, frictionless, or compression only.  Refer to Troubleshooting in the Help System for more details."
+  ], 
+  [
+   "Warning", 
+   "The reference convergence value may be less than the threshold, you can overwrite the minimum reference value by specifying it under the nonlinear controls of analysis settings."
+  ], 
+  [
+   "Warning", 
+   "One or more MPC or Lagrange Multiplier formulation based contact regions or remote boundary conditions may have conflicts with other applied boundary conditions or other contact or symmetry regions. This may reduce solution accuracy. For MPC based remote points, setting the relaxation method may help eliminate overconstraint. Tip: You may graphical"
+  ], 
+  [
+   "Warning", 
+   "Prime Quad Mesher was disabled on some bodies due to scoping of unsupported controls. See User Guide for more details."
+  ], 
+  [
+   "Warning", 
+   "Prime Quad Mesher was disabled on some bodies due to scoping of unsupported controls. See User Guide for more details."
+  ]
+ ], 
+ "peak_kN": 41.283959451872327, 
+ "states_after": [
+  [
+   "Analysis Settings", 
+   "FullyDefined"
+  ], 
+  [
+   "Nodal Displacement", 
+   "FullyDefined"
+  ], 
+  [
+   "Nodal Displacement 2", 
+   "FullyDefined"
+  ], 
+  [
+   "Nodal Displacement 3", 
+   "FullyDefined"
+  ], 
+  [
+   "Nodal Displacement 4", 
+   "FullyDefined"
+  ], 
+  [
+   "Remote Displacement", 
+   "FullyDefined"
+  ], 
+  [
+   "Remote Displacement 2", 
+   "FullyDefined"
+  ], 
+  [
+   "Remote Displacement 3", 
+   "FullyDefined"
+  ], 
+  [
+   "Solution", 
+   "NotSolved"
+  ], 
+  [
+   "Solution Information", 
+   "NotSolved"
+  ], 
+  [
+   "Directional Deformation", 
+   "NotSolved"
+  ], 
+  [
+   "Directional Deformation 2", 
+   "NotSolved"
+  ], 
+  [
+   "Directional Deformation 3", 
+   "NotSolved"
+  ], 
+  [
+   "Directional Deformation 4", 
+   "NotSolved"
+  ], 
+  [
+   "Directional Deformation 5", 
+   "NotSolved"
+  ], 
+  [
+   "Directional Deformation 6", 
+   "NotSolved"
+  ], 
+  [
+   "Equivalent Plastic Strain", 
+   "NotSolved"
+  ], 
+  [
+   "Force Reaction", 
+   "NotSolved"
+  ], 
+  [
+   "Force Reaction 2", 
+   "NotSolved"
+  ], 
+  [
+   "Force Reaction 3", 
+   "NotSolved"
+  ], 
+  [
+   "Connection Group", 
+   "FullyDefined"
+  ], 
+  [
+   "BOTTOM_LINE", 
+   "FullyDefined"
+  ], 
+  [
+   "Z_NODE", 
+   "FullyDefined"
+  ], 
+  [
+   "TOP_A", 
+   "FullyDefined"
+  ], 
+  [
+   "TOP_B", 
+   "FullyDefined"
+  ], 
+  [
+   "END0", 
+   "FullyDefined"
+  ], 
+  [
+   "END1", 
+   "FullyDefined"
+  ], 
+  [
+   "END_A", 
+   "Meshed"
+  ], 
+  [
+   "END_B", 
+   "Meshed"
+  ], 
+  [
+   "MID", 
+   "Meshed"
+  ], 
+  [
+   "SYS\\INDENTER", 
+   "FullyDefined"
+  ]
+ ], 
+ "peak_shortening_mm": 1.5215095999999946, 
+ "tube_nodes": 2280, 
+ "max_disp_mm": 9.0711, 
+ "peak_plastic_strain": "0.13851910559472672 [m m^-1]", 
+ "mirror_gap_mm": 7.2595132943192864e-06, 
+ "tube_edges": 4, 
+ "force_balance_pct": 2.4617760960037549e-06, 
+ "cases": [
+  {
+   "error": "Traceback (most recent call last):\n  File \"<ROOT>\\workbench\\validation\\RT_restart_134257_files\\dp0\\global\\MECH\\f57d08fa-f5f5-48b1-b62e-e046f60a3c23.py\", line 222, in <module>\n    if q[\"state\"] != \"Solved\": raise Exception(\"not solved\")\nException: not solved\n", 
+   "restart_seen": [
+    [
+     0, 
+     "0", 
+     "0"
+    ], 
+    [
+     1, 
+     "1", 
+     "13"
+    ], 
+    [
+     2, 
+     "2", 
+     "12"
+    ]
+   ], 
+   "state": "SolveFailed", 
+   "solve_s": 71.81365966796875, 
+   "points": [
+    3, 
+    3
+   ], 
+   "ok": false, 
+   "messages": [
+    [
+     "Warning", 
+     "Probe is displaying an unconverged solution"
+    ], 
+    [
+     "Warning", 
+     "Probe is displaying an unconverged solution"
+    ], 
+    [
+     "Error", 
+     "An unknown error occurred during solution.  Check the Solver Output on the Solution Information object for possible causes."
+    ], 
+    [
+     "Warning", 
+     "Although the solution failed to solve completely at all time points, partial results at some points have been able to be solved.  Refer to Troubleshooting in the Help System for more details."
+    ], 
+    [
+     "Warning", 
+     "The solution failed to solve completely at all time points. Restart points are available to continue the analysis. "
+    ], 
+    [
+     "Warning", 
+     "The unconverged solution (identified as Substep 999999) is output for analysis debug purposes. Results at this time should not be used for any other purpose."
+    ], 
+    [
+     "Warning", 
+     "Large deformation effects are active which may have invalidated some of your applied supports such as displacement, cylindrical, frictionless, or compression only.  Refer to Troubleshooting in the Help System for more details."
+    ], 
+    [
+     "Warning", 
+     "An unknown error occurred during solution.  Check the Solver Output on the Solution Information object for possible causes."
+    ], 
+    [
+     "Warning", 
+     "Contact status has experienced an abrupt change.  Check results carefully for possible contact separation."
+    ], 
+    [
+     "Warning", 
+     "The reference convergence value may be less than the threshold, you can overwrite the minimum reference value by specifying it under the nonlinear controls of analysis settings."
+    ]
+   ], 
+   "id": "RT_again", 
+   "case": {
+    "id": "RT_again", 
+    "shorten_mm": 3.8041543774
+   }
+  }
+ ], 
+ "steps": [
+  "meshed @5s", 
+  "mesh checked @5s", 
+  "setup done @12s", 
+  "try 1 travel 8.950 dent 6.599 @130s", 
+  "base case read @194s", 
+  "case RT_again @266s", 
+  "exported @273s"
+ ], 
+ "case_ok": true
+}

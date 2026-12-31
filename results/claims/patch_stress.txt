@@ -1,0 +1,10 @@
+D10 max ep 0.2095 at z=0.00D angle 30 | stored -
+   sz: centre top -276 (-444 to 56, n=165) | centre bottom 16 (2 to 24, n=165) | 2D top -244 (-278 to -193, n=165) | 2D bottom -11 (-72 to 10, n=165) | min -444 max 56
+D10_C50_S000_P000 max ep 0.1706 at z=0.00D angle -37 | stored -
+   sz: centre top -183 (-439 to 161, n=165) | centre bottom 12 (5 to 22, n=165) | 2D top -142 (-188 to -64, n=165) | 2D bottom -7 (-59 to 15, n=165) | min -439 max 161
+D10_C50_S200_P000 max ep 0.1401 at z=2.31D angle -45 | stored -
+   sz: centre top -187 (-338 to 20, n=165) | centre bottom 12 (5 to 29, n=165) | 2D top -345 (-368 to -321, n=165) | 2D bottom 21 (-40 to 43, n=165) | min -368 max 43
+D10_C50_S200_P180 max ep 0.2087 at z=0.00D angle -30 | stored -
+   sz: centre top -238 (-421 to -35, n=165) | centre bottom 3 (-6 to 9, n=165) | 2D top -246 (-279 to -196, n=165) | 2D bottom -27 (-114 to 5, n=165) | min -421 max 12
+D10_C50_S400_P000 max ep 0.1360 at z=3.69D angle -37 | stored -
+   sz: centre top -203 (-362 to -0, n=165) | centre bottom 6 (0 to 11, n=165) | 2D top -193 (-255 to -134, n=165) | 2D bottom 29 (-38 to 58, n=165) | min -379 max 58

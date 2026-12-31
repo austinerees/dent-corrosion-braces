@@ -1,0 +1,61 @@
+{
+ "units_restored": true, 
+ "peak_time": 4.299999999999994, 
+ "evaluated": true, 
+ "ok": true, 
+ "made": [
+  "sz_peak_in_legend", 
+  "sz_peak_in_3d", 
+  "sz_peak_in_2d", 
+  "sz_peak_in_whole", 
+  "sz_peak_all_legend", 
+  "sz_peak_all_3d", 
+  "sz_peak_all_2d", 
+  "sz_peak_all_whole", 
+  "ep_end_in_legend", 
+  "ep_end_in_3d", 
+  "ep_end_in_2d", 
+  "ep_end_in_whole", 
+  "ep_end_all_legend", 
+  "ep_end_all_3d", 
+  "ep_end_all_2d", 
+  "ep_end_all_whole"
+ ], 
+ "scaling": "True", 
+ "bands": "Ansys default, equal bands", 
+ "thickness": "on", 
+ "text": [
+  [
+   "ep_peak_in", 
+   "Equivalent Plastic Strain (m/m)"
+  ], 
+  [
+   "sz_peak_in", 
+   "Normal Stress (Pa)"
+  ], 
+  [
+   "ep_peak_out", 
+   "Equivalent Plastic Strain (m/m)"
+  ], 
+  [
+   "sz_peak_out", 
+   "Normal Stress (Pa)"
+  ], 
+  [
+   "ep_end_in", 
+   "Equivalent Plastic Strain (m/m)"
+  ], 
+  [
+   "sz_end_in", 
+   "Normal Stress (Pa)"
+  ], 
+  [
+   "ep_end_out", 
+   "Equivalent Plastic Strain (m/m)"
+  ], 
+  [
+   "sz_end_out", 
+   "Normal Stress (Pa)"
+  ]
+ ]
+}

@@ -1,0 +1,230 @@
+{
+ "cases": [
+  {
+   "state": "Solved", 
+   "solve_s": 417.32733154296875, 
+   "peak_over_Py": 0.36070033660508571, 
+   "final_over_peak": 0.5631631384510456, 
+   "points": 24, 
+   "ok": true, 
+   "shape": {
+    "end": {
+     "diameter_change_mm": -8.500999999999998, 
+     "bottom_line_move_mm": -23.505000000000003, 
+     "bottom_line_move_at_s_over_D": -0.0425657120439389, 
+     "diameter_change_at_s_over_D": 0.0
+    }, 
+    "peak": {
+     "diameter_change_mm": -1.5446, 
+     "bottom_line_move_mm": -4.7395, 
+     "bottom_line_move_at_s_over_D": 0.0, 
+     "diameter_change_at_s_over_D": 0.0
+    }
+   }, 
+   "messages": [
+    [
+     "Warning", 
+     "The reference convergence value may be less than the threshold, you can overwrite the minimum reference value by specifying it under the nonlinear controls of analysis settings."
+    ], 
+    [
+     "Warning", 
+     "One or more MPC or Lagrange Multiplier formulation based contact regions or remote boundary conditions may have conflicts with other applied boundary conditions or other contact or symmetry regions. This may reduce solution accuracy. For MPC based remote points, setting the relaxation method may help eliminate overconstraint. Tip: You may graphical"
+    ]
+   ], 
+   "curve_method": "24 of 67 points read", 
+   "total_s": 510.53685760498047, 
+   "id": "CHO_D2_C", 
+   "force_balance_pct": 5.3236178000094088e-07, 
+   "peak_kN": 34.393784659228935, 
+   "export_s": 85.104972839355469, 
+   "peak_shortening_mm": 1.160943666666664, 
+   "case": {
+    "id": "CHO_D2_C", 
+    "dc": 0
+   }
+  }
+ ], 
+ "end_nodes": [
+  72, 
+  72
+ ], 
+ "ok": true, 
+ "hardening": [
+  [
+   "Isotropic Hardening", 
+   "{'Stress': ['Pa', 504000000.0, 514600000.0, 546400000.0, 673600000.0], 'Temperature': ['C', 0.0, 0.0, 0.0, 0.0], 'Plastic Strain': ['m m^-1', 0.0, 0.050000000000000003, 0.20000000000000001, 0.80000000000000004]}"
+  ]
+ ], 
+ "cfg": {
+  "fine_steps": 60, 
+  "Pu_over_Py_test": 0.46139999999999998, 
+  "OD_mm": 50.980000000000004, 
+  "bow_table_mm": 5.8, 
+  "tag": "CHO_D2_comp", 
+  "fy_MPa": 504.0, 
+  "check_MPa": 504.0, 
+  "Ri_mm": 24.28, 
+  "bow_mm": 5.2244, 
+  "mid_size_mm": 2.124166666666667, 
+  "Rref_mm": 24.885, 
+  "target_mm": 6.2213, 
+  "n_around": 72, 
+  "L_mm": 1000.0, 
+  "shorten_mm": 3.803774, 
+  "coarse_to_mm": 0.35660399999999998, 
+  "zone_D": 2.5, 
+  "indenter_size_mm": 2.6693043033333335, 
+  "cases": [
+   {
+    "id": "CHO_D2_C", 
+    "dc": 0
+   }
+  ], 
+  "indenter_R_mm": 5.098000000000001, 
+  "dent_tag": "CHO_D2", 
+  "steel": "TEST_NEAR_FLAT", 
+  "t_mm": 1.21, 
+  "E_MPa": 212000.0, 
+  "end_size_mm": 4.809433962264151, 
+  "mu": 0.20000000000000001
+ }, 
+ "elements": 19872, 
+ "mesh_unit": "m", 
+ "bodies_in": [
+  [
+   "MID(Static Structural)", 
+   "0.00121 [m]", 
+   "Middle", 
+   "", 
+   "UnderDefined"
+  ], 
+  [
+   "END_B(Static Structural)", 
+   "0.00121 [m]", 
+   "Middle", 
+   "", 
+   "UnderDefined"
+  ], 
+  [
+   "END_A(Static Structural)", 
+   "0.00121 [m]", 
+   "Middle", 
+   "", 
+   "UnderDefined"
+  ]
+ ], 
+ "z_ends": [
+  7.3537899879999995e-05, 
+  0.99992645140000003
+ ], 
+ "transfer": {
+  "worst_mm": 4.990999999919532e-05, 
+  "source": 19944, 
+  "matched": 19944
+ }, 
+ "bodies_set": [
+  [
+   "MID(Static Structural)", 
+   "0.00121 [m]", 
+   "Middle", 
+   "Structural Steel", 
+   "Meshed"
+  ], 
+  [
+   "END_B(Static Structural)", 
+   "0.00121 [m]", 
+   "Middle", 
+   "Structural Steel", 
+   "Meshed"
+  ], 
+  [
+   "END_A(Static Structural)", 
+   "0.00121 [m]", 
+   "Middle", 
+   "Structural Steel", 
+   "Meshed"
+  ]
+ ], 
+ "steps": [
+  "bodies set @0s", 
+  "shape compared @1s", 
+  "setup done @1s", 
+  "case CHO_D2_C @512s"
+ ], 
+ "states": [
+  [
+   "Analysis Settings", 
+   "FullyDefined"
+  ], 
+  [
+   "Remote Displacement", 
+   "FullyDefined"
+  ], 
+  [
+   "Remote Displacement 2", 
+   "FullyDefined"
+  ], 
+  [
+   "Solution", 
+   "NotSolved"
+  ], 
+  [
+   "BOTTOM_LINE(Static Structural)", 
+   "FullyDefined"
+  ], 
+  [
+   "Z_NODE(Static Structural)", 
+   "FullyDefined"
+  ], 
+  [
+   "TOP_A(Static Structural)", 
+   "FullyDefined"
+  ], 
+  [
+   "TOP_B(Static Structural)", 
+   "FullyDefined"
+  ], 
+  [
+   "END0", 
+   "FullyDefined"
+  ], 
+  [
+   "END1", 
+   "FullyDefined"
+  ], 
+  [
+   "RP0", 
+   "FullyDefined"
+  ], 
+  [
+   "RP1", 
+   "FullyDefined"
+  ], 
+  [
+   "MID(Static Structural)", 
+   "Meshed"
+  ], 
+  [
+   "END_B(Static Structural)", 
+   "Meshed"
+  ], 
+  [
+   "END_A(Static Structural)", 
+   "Meshed"
+  ]
+ ], 
+ "fr_attrs": [
+  "ClearGeneratedData", 
+  "DataModelObjectCategory", 
+  "ExportAnimation", 
+  "GetObjectData", 
+  "GetPropertyValue", 
+  "MaximumTotal", 
+  "MaximumXAxis", 
+  "MaximumYAxis", 
+  "MaximumZAxis", 
+  "ScaleFactorValue"
+ ], 
+ "nodes": 19944, 
+ "elasticity": "{'Shear Modulus': ['Pa', 81538461538.4615], 'Bulk Modulus': ['Pa', 176666666666.667], \"Poisson's Ratio\": ['', 0.29999999999999999], 'Temperature': ['C', 7.8886090522101181e-31], \"Young's Modulus\": ['Pa', 212000000000.0]}"
+}

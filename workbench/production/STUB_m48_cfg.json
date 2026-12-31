@@ -1,0 +1,33 @@
+{
+ "OD_mm": 508,
+ "t_mm": 12.7,
+ "Ri_mm": 241.3,
+ "L_mm": 1524.0,
+ "bow_mm": 0.001,
+ "E_MPa": 210000,
+ "fy_MPa": 355,
+ "steel": "S355_DNV2013",
+ "check_MPa": 366.1,
+ "zone_D": 1.0,
+ "indenter_R_mm": 127,
+ "indenter_size_mm": 12,
+ "mu": 0.2,
+ "n_around": 48,
+ "mid_size_mm": 31.75,
+ "end_size_mm": 31.75,
+ "coarse_to_mm": 1.0,
+ "shorten_mm": 12.0,
+ "fine_steps": 40,
+ "tag": "STUB_m48",
+ "target_mm": 1,
+ "cases": [
+  {
+   "id": "STUB_m48",
+   "dc": 0.0
+  }
+ ],
+ "Rref_mm": 247.65,
+ "offset_sign": 1,
+ "ends": "fixed",
+ "yield_only": true
+}

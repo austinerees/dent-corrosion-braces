@@ -1,0 +1,16 @@
+section,claim,stated,recomputed,result,source
+2.5,Dented tubes: mean / COV / modes,1.004 / 0.061 / 9 of 9,agrees,OK,validation/validation_results.csv
+2.5,Dented tubes: largest error %,13.5,13.48,OK,validation/validation_results.csv
+2.5,Dent and wall loss: ratios,1.20 and 1.10,1.201 and 1.104,OK,validation/validation_results.csv
+2.5,Short tube against hand calculation %,-0.65,-0.65,OK,workbench/production/STUB_m48_curve.csv
+3.3,Hollow at the patch 0.10D dent 2D and 4D mm,71 to 74,71.2 and 73.6,OK,node displacements uy_end
+3.3,Hollow at the patch 0.05D dent 2D and 4D mm,78 to 80,78.3 and 79.5,OK,node displacements uy_end
+3.3,Dent deepens at 2D and 4D mm (0.10D),about 1,1.2 and 0.9,OK,node displacements uY2 and uy_end
+3.3,Dent deepens at 1D mm (0.10D),12,11.5,OK,node displacements uY2 and uy_end
+3.3,Place of the new hollow /D,1.1 2.2 3.8,1.12 2.19 3.81,OK,case json shape
+3.3,Stress 2D from the dent both sides MPa,-244 and -11,-244 and -11,OK,results/claims/patch_stress.txt
+3.3,Beam theory difference against model MPa,234 and 233,234 and 233,OK,results/claims/beam_check.txt
+3.3,Beam theory agreement at full wall %,within 8,largest 7.8,OK,results/claims/beam_check.txt
+3.3,Patch stress at 2D MPa,-345 (-321 to -368),-345 (-321 to -368),OK,results/claims/patch_stress.txt
+3.4,Patch stress opposite side at 2D MPa,-27,-27,OK,results/claims/patch_stress.txt
+3.4,Largest plastic strain dent only / opposite 2D,0.209,0.2095 / 0.2087,OK,results/claims/patch_stress.txt

@@ -1,0 +1,102 @@
+section,claim,stated,recomputed,tolerance,result,source
+3,intact peak load / Py,0.781,0.78076,0.0005,OK,master_results.csv
+3.1,D10 Rd,0.683,0.68332,0.0005,OK,master_results.csv
+3.1,D10 loss %,32,31.66848,0.5,OK,master_results.csv
+3.1,D10 bow mm,48.6,48.59183,0.05,OK,master_results.csv
+3.1,D10 hollow length / D,1.04,1.03934,0.005,OK,master_results.csv
+3.1,D05 Rd,0.888,0.88832,0.0005,OK,master_results.csv
+3.1,D05 loss %,11,11.16809,0.5,OK,master_results.csv
+3.1,D05 bow mm,21.5,21.52683,0.05,OK,master_results.csv
+3.1,D05 hollow length / D,0.71,0.70543,0.005,OK,master_results.csv
+3.1,added bow falls by almost three quarters (share),0.75,0.71442,0.05,OK,master_results.csv
+3.2,Rc dented side (lowest),0.719,0.71888,0.0005,OK,interaction_m48.csv
+3.2,Rc dented side (highest),0.743,0.74282,0.0005,OK,interaction_m48.csv
+3.2,Rc opposite side (lowest),0.864,0.86368,0.0005,OK,interaction_m48.csv
+3.2,Rc opposite side (highest),0.875,0.87502,0.0005,OK,interaction_m48.csv
+3.2,"change of Rc, 0 to 4D, dented side",0.024,0.02393,0.0005,OK,interaction_m48.csv
+3.2,"same, opposite side",0.011,0.01134,0.0005,OK,interaction_m48.csv
+3.3,Imin 0.10D dented side s=0,0.749,0.74917,0.0005,OK,interaction_m48.csv
+3.3,Imin 0.10D dented side s=0.5,0.792,0.79206,0.0005,OK,interaction_m48.csv
+3.3,Imin 0.10D dented side 1D-4D (lowest),0.896,0.89589,0.0006,OK,interaction_m48.csv
+3.3,Imin 0.10D dented side 1D-4D (highest),0.908,0.9085,0.0006,OK,interaction_m48.csv
+3.3,Imin 0.05D dented side s=0,0.861,0.86143,0.0005,OK,interaction_m48.csv
+3.3,Imin 0.05D dented side s=0.5,0.926,0.92626,0.0005,OK,interaction_m48.csv
+3.3,Imin 0.05D dented side s=1,0.97,0.96976,0.0005,OK,interaction_m48.csv
+3.3,Imin 0.05D dented side s=2,0.968,0.96811,0.0005,OK,interaction_m48.csv
+3.3,Imin 0.05D dented side s=4,0.95,0.9498,0.0005,OK,interaction_m48.csv
+3.3,rise of Rc 2D to 4D,0.02,0.02015,0.0005,OK,interaction_m48.csv
+3.3,"rise of Rdc 2D to 4D, 0.05D",0.006,0.00591,0.0005,OK,interaction_m48.csv
+3.3,Rdc 0.10D 1D-4D (lowest),0.612,0.61217,0.0005,OK,interaction_m48.csv
+3.3,Rdc 0.10D 1D-4D (highest),0.621,0.62079,0.0005,OK,interaction_m48.csv
+3.3,Rc 1D-4D (lowest),0.723,0.72267,0.0005,OK,interaction_m48.csv
+3.3,Rc 1D-4D (highest),0.743,0.74282,0.0005,OK,interaction_m48.csv
+3.4,Imin 0.10D opposite (lowest),1.004,1.00436,0.0005,OK,interaction_m48.csv
+3.4,Imin 0.10D opposite (highest),1.008,1.00825,0.0005,OK,interaction_m48.csv
+3.4,Imin 0.05D opposite (lowest),1.027,1.02697,0.0005,OK,interaction_m48.csv
+3.4,Imin 0.05D opposite (highest),1.042,1.04163,0.0005,OK,interaction_m48.csv
+3.4,"0.05D opposite, gain over dent only % (lowest)",1,1.15992,0.5,OK,interaction_m48.csv
+3.4,"0.05D opposite, gain over dent only % (highest)",1,1.30456,0.5,OK,interaction_m48.csv
+3.4,bow only,0.766,0.76648,0.0005,OK,BOW_m48.json
+3.4,bow test Imin s=1D,0.801,0.80086,0.0005,OK,BOW_m48.json
+3.4,"bow test, weaker than dented brace % s=1D",6,6.18694,0.5,OK,BOW_m48.json
+3.4,bow test Imin s=2D,0.807,0.80702,0.0005,OK,BOW_m48.json
+3.4,"bow test, weaker than dented brace % s=2D",5,4.732,0.5,OK,BOW_m48.json
+3.4,bow test Imin s=4D,0.815,0.81523,0.0005,OK,BOW_m48.json
+3.4,"bow test, weaker than dented brace % s=4D",2,2.45284,0.5,OK,BOW_m48.json
+3.4,bow test Imin opposite 2D,1.005,1.00521,0.0005,OK,BOW_m48.json
+3.5,"first rule, overestimate % s=0",33,33.48098,0.5,OK,interaction_m48.csv
+3.5,"first rule, overestimate % s=0.5D",26,26.25247,0.5,OK,interaction_m48.csv
+3.5,"first rule, overestimate % 1D-4D (lowest)",10,10.07165,0.5,OK,interaction_m48.csv
+3.5,"first rule, overestimate % 1D-4D (highest)",12,11.62119,0.5,OK,interaction_m48.csv
+3.5,Iprod 0.10D s=0,1.042,1.04213,0.0005,OK,interaction_m48.csv
+3.5,Iprod 0.10D other dented side (lowest),1.1,1.10083,0.005,OK,interaction_m48.csv
+3.5,Iprod 0.10D other dented side (highest),1.25,1.24931,0.005,OK,interaction_m48.csv
+3.5,Iprod 0.10D opposite (lowest),1.15,1.15226,0.005,OK,interaction_m48.csv
+3.5,Iprod 0.10D opposite (highest),1.16,1.16287,0.005,OK,interaction_m48.csv
+3.5,Iprod 0.05D s=0,0.97,0.96973,0.0005,OK,interaction_m48.csv
+3.5,"second rule, overestimate %",3,3.12181,0.5,OK,interaction_m48.csv
+3.5,Iprod 0.05D 0.5D-4D (lowest),1.043,1.04272,0.0005,OK,interaction_m48.csv
+3.5,Iprod 0.05D 0.5D-4D (highest),1.092,1.09168,0.0005,OK,interaction_m48.csv
+3.5,screening rule mean error %,-7,-6.888,0.5,OK,interaction_m48.csv
+3.5,screening rule lowest error %,-24,-23.95809,0.5,OK,interaction_m48.csv
+3.5,screening rule cases overestimated,0,0,0,OK,interaction_m48.csv
+3.6,"shortening at peak, intact mm",14.5,14.5,0.05,OK,master_results.csv
+3.6,"shortening at peak, 0.10D dent mm",11.8,11.77624,0.05,OK,master_results.csv
+3.6,"shortening at peak, s=0 mm",8.4,8.4196,0.05,OK,master_results.csv
+3.6,"shortening at peak, 1D and 4D mm (lowest)",11.2,11.2168,0.05,OK,master_results.csv
+3.6,"shortening at peak, 1D and 4D mm (highest)",11.5,11.49652,0.05,OK,master_results.csv
+3.6,load 5 mm after peak % s=0D,87,87.16215,0.5,OK,curve.csv
+3.6,load 5 mm after peak % s=1D,83,82.90533,0.5,OK,curve.csv
+3.6,load 5 mm after peak % s=4D,76,75.61772,0.5,OK,curve.csv
+3.6,0.05D: peak shortening s=0 mm,9.5,9.53848,0.05,OK,master_results.csv
+3.6,0.05D dent only mm,13.5,13.45456,0.05,OK,master_results.csv
+3.6,0.05D: peak shortening 1D-4D mm (lowest),10.9,10.93708,0.05,OK,master_results.csv
+3.6,0.05D: peak shortening 1D-4D mm (highest),11.2,11.2168,0.05,OK,master_results.csv
+3.6,0.05D: load 5 mm after peak % s=0,78,77.80247,0.5,OK,curve.csv
+3.6,0.05D: load 5 mm after peak % 1D-4D (lowest),66,66.25923,0.5,OK,curve.csv
+3.6,0.05D: load 5 mm after peak % 1D-4D (highest),69,68.90316,0.5,OK,curve.csv
+3.7,Imin 24 to 48 %,1.9,1.92831,0.05,OK,uncertainty.json
+3.7,Imin 48 to 72 %,0.1,0.09246,0.05,OK,uncertainty.json
+3.7,Imin extrapolated,0.75,0.75042,0.0005,OK,uncertainty.json
+3.7,mesh uncertainty of Imin %,0.2,0.20802,0.05,OK,uncertainty.json
+3.7,combined uncertainty of Imin %,0.5,0.53233,0.05,OK,uncertainty.json
+3.7,combined uncertainty of Rd %,1.5,1.46884,0.05,OK,uncertainty.json
+3.7,combined uncertainty of Rdc %,1.8,1.75926,0.05,OK,uncertainty.json
+3.4,"bow picture, largest plastic strain BOWP_INTACT",0.0113,0.01133,0.0005,OK,BOWP_INTACT_m48_ep_end_all.txt
+3.4,"bow picture, loss of diameter mm BOWP_INTACT",5.6,5.6,0.5,OK,BOWP_INTACT_m48.json
+3.4,"bow picture, largest plastic strain BOWP_S200_P000",0.128,0.12765,0.0005,OK,BOWP_S200_P000_m48_ep_end_all.txt
+3.4,"bow picture, loss of diameter mm BOWP_S200_P000",78,78.48,0.5,OK,BOWP_S200_P000_m48.json
+3.4,"bow picture, largest plastic strain BOWP_S400_P000",0.147,0.14695,0.0005,OK,BOWP_S400_P000_m48_ep_end_all.txt
+3.4,"bow picture, loss of diameter mm BOWP_S400_P000",79,79.41,0.5,OK,BOWP_S400_P000_m48.json
+3.4,"bow picture, largest plastic strain BOW",0.014,0.01435,0.0005,OK,BOW_m48_ep_end_all.txt
+3.4,"bow picture, loss of diameter mm BOW",7,6.99,0.5,OK,BOW_m48.json
+3.4,"bow test, strength with patch / without, inner side (lowest)",0.755,0.75521,0.0005,OK,BOW_m48.json
+3.4,"bow test, strength with patch / without, inner side (highest)",0.79,0.79006,0.0005,OK,BOW_m48.json
+3.4,"same ratio, dented brace (lowest)",0.896,0.89589,0.0005,OK,interaction_m48.csv
+3.4,"same ratio, dented brace (highest)",0.908,0.9085,0.0005,OK,interaction_m48.csv
+3.7,observed order,4.1,4.1412,0.05,OK,uncertainty.json
+2.2,"friction, change of strength % -mu0",0.07,0.07393,0.005,OK,-mu0
+2.2,"friction, change of strength % -mu3",0.05,0.05167,0.005,OK,-mu3
+3.3,"gap at 4D, cut-off 10% and 50% (lowest)",2.4,2.38028,0.05,OK,master_results.csv
+3.3,"gap at 4D, cut-off 10% and 50% (highest)",3.3,3.34281,0.05,OK,master_results.csv
+3.5,"rule, worst overestimate % with cut-offs 10% and 50%",0,0,0.0005,OK,master_results.csv

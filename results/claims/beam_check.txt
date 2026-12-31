@@ -1,0 +1,18 @@
+A 19762 mm2 W 2.447e+06 mm3 Py 7015.4 kN sector factor 0.9003
+thin-wall Pe 10954 kN, slenderness 0.8003
+D10                  z=-2.0D e=85.0 mm  P/A -189 | model top -245 bottom -10 diff 234 | beam diff 234 ratio 1.001 | beam top -306 bottom -72
+D10                  z=+2.0D e=85.0 mm  P/A -189 | model top -244 bottom -11 diff 233 | beam diff 234 ratio 0.997 | beam top -306 bottom -72
+D10                  z=+3.5D e=73.1 mm  P/A -189 | model top -275 bottom -73 diff 203 | beam diff 201 ratio 1.008 | beam top -290 bottom -89
+D10                  z=-3.5D e=73.1 mm  P/A -189 | model top -276 bottom -72 diff 204 | beam diff 201 ratio 1.014 | beam top -290 bottom -89
+D10_C50_S200_P180    z=-2.0D e=84.4 mm  P/A -191 | model top -247 bottom -14 diff 233 | beam diff 234 ratio 0.996 | beam top -308 bottom -74
+D10_C50_S200_P180    z=+2.0D e=84.3 mm  P/A -191 | model top -246 bottom -27 diff 219 | beam diff 234 ratio 0.936 | beam top -307 bottom -74
+D10_C50_S200_P180    z=+3.5D e=72.5 mm  P/A -191 | model top -276 bottom -73 diff 203 | beam diff 201 ratio 1.009 | beam top -291 bottom -90
+D10_C50_S200_P180    z=-3.5D e=72.6 mm  P/A -191 | model top -277 bottom -73 diff 204 | beam diff 201 ratio 1.014 | beam top -291 bottom -90
+D10_C50_S200_P000    z=-2.0D e=83.6 mm  P/A -170 | model top -208 bottom -9 diff 199 | beam diff 206 ratio 0.963 | beam top -273 bottom -67
+D10_C50_S200_P000    z=+2.0D e=87.0 mm  P/A -170 | model top -345 bottom 21 diff 366 | beam diff 215 ratio 1.706 | beam top -277 bottom -62
+D10_C50_S200_P000    z=+3.5D e=75.0 mm  P/A -170 | model top -217 bottom -37 diff 180 | beam diff 185 ratio 0.970 | beam top -262 bottom -77
+D10_C50_S200_P000    z=-3.5D e=71.7 mm  P/A -170 | model top -245 bottom -65 diff 180 | beam diff 177 ratio 1.016 | beam top -258 bottom -81
+D10_C50_S000_P000    z=-2.0D e=70.7 mm  P/A -142 | model top -142 bottom -6 diff 135 | beam diff 146 ratio 0.925 | beam top -215 bottom -69
+D10_C50_S000_P000    z=+2.0D e=70.7 mm  P/A -142 | model top -142 bottom -7 diff 134 | beam diff 146 ratio 0.922 | beam top -215 bottom -69
+D10_C50_S000_P000    z=+3.5D e=60.5 mm  P/A -142 | model top -189 bottom -63 diff 127 | beam diff 125 ratio 1.015 | beam top -204 bottom -79
+D10_C50_S000_P000    z=-3.5D e=60.5 mm  P/A -142 | model top -190 bottom -62 diff 127 | beam diff 125 ratio 1.021 | beam top -204 bottom -79

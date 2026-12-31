@@ -1,0 +1,375 @@
+{
+ "nodes_before_merge": 13945, 
+ "contact_active": [
+  "True", 
+  "True", 
+  "False", 
+  "FullyDefined", 
+  "Contact Region"
+ ], 
+ "triangles": 0, 
+ "failed_solves": [
+  [
+   3.06, 
+   150, 
+   "SolveFailed", 
+   [
+    [
+     "Error", 
+     "An unknown error occurred during solution.  Check the Solver Output on the Solution Information object for possible causes."
+    ], 
+    [
+     "Warning", 
+     "Although the solution failed to solve completely at all time points, partial results at some points have been able to be solved.  Refer to Troubleshooting in the Help System for more details."
+    ], 
+    [
+     "Warning", 
+     "The solution failed to solve completely at all time points. Restart points are available to continue the analysis. "
+    ], 
+    [
+     "Warning", 
+     "The unconverged solution (identified as Substep 999999) is output for analysis debug purposes. Results at this time should not be used for any other purpose."
+    ], 
+    [
+     "Warning", 
+     "Large deformation effects are active which may have invalidated some of your applied supports such as displacement, cylindrical, frictionless, or compression only.  Refer to Troubleshooting in the Help System for more details."
+    ], 
+    [
+     "Warning", 
+     "An unknown error occurred during solution.  Check the Solver Output on the Solution Information object for possible causes."
+    ], 
+    [
+     "Warning", 
+     "The reference convergence value may be less than the threshold, you can overwrite the minimum reference value by specifying it under the nonlinear controls of analysis settings."
+    ], 
+    [
+     "Warning", 
+     "One or more MPC or Lagrange Multiplier formulation based contact regions or remote boundary conditions may have conflicts with other applied boundary conditions or other contact or symmetry regions. This may reduce solution accuracy. For MPC based remote points, setting the relaxation method may help eliminate overconstraint. Tip: You may graphical"
+    ], 
+    [
+     "Warning", 
+     "Prime Quad Mesher was disabled on some bodies due to scoping of unsupported controls. See User Guide for more details."
+    ], 
+    [
+     "Warning", 
+     "Prime Quad Mesher was disabled on some bodies due to scoping of unsupported controls. See User Guide for more details."
+    ]
+   ]
+  ]
+ ], 
+ "state": "SolveFailed", 
+ "tube_nodes": 13584, 
+ "normals_out_in": [
+  13536, 
+  0
+ ], 
+ "active": [
+  [
+   "Nodal Displacement", 
+   true, 
+   true, 
+   false
+  ], 
+  [
+   "Nodal Displacement 2", 
+   true, 
+   true, 
+   false
+  ], 
+  [
+   "Nodal Displacement 3", 
+   true, 
+   true, 
+   false
+  ], 
+  [
+   "Nodal Displacement 4", 
+   true, 
+   true, 
+   false
+  ], 
+  [
+   "Remote Displacement 2", 
+   false, 
+   false, 
+   true
+  ], 
+  [
+   "Remote Displacement 3", 
+   false, 
+   false, 
+   true
+  ]
+ ], 
+ "ok": false, 
+ "contact_state": "FullyDefined", 
+ "cfg": {
+  "fine_steps": 150, 
+  "Pu_over_Py_test": 0.47999999999999998, 
+  "OD_mm": 51.7123, 
+  "tag": "SMI79_A3_cont", 
+  "fy_MPa": 242.21, 
+  "Ri_mm": 24.14385, 
+  "bow_mm": 9.5391, 
+  "mid_size_mm": 3.23201875, 
+  "Rref_mm": 25.0, 
+  "target_mm": 2.4, 
+  "travel_mm": 3.06, 
+  "n_around": 48, 
+  "L_mm": 1734.38, 
+  "shorten_mm": 3.200641, 
+  "zone_D": 2.5, 
+  "indenter_size_mm": 2.707647409283333, 
+  "indenter_R_mm": 5.17123, 
+  "steel": "TEST_NEAR_FLAT", 
+  "t_mm": 1.7123, 
+  "E_MPa": 210000.0, 
+  "end_size_mm": 7.317778301886793, 
+  "align_tol": 0.20000000000000001, 
+  "mu": 0.20000000000000001
+ }, 
+ "elements": 13885, 
+ "n_bottom": 283, 
+ "tries": [], 
+ "messages": [
+  [
+   "Error", 
+   "An unknown error occurred during solution.  Check the Solver Output on the Solution Information object for possible causes."
+  ], 
+  [
+   "Warning", 
+   "Although the solution failed to solve completely at all time points, partial results at some points have been able to be solved.  Refer to Troubleshooting in the Help System for more details."
+  ], 
+  [
+   "Warning", 
+   "The solution failed to solve completely at all time points. Restart points are available to continue the analysis. "
+  ], 
+  [
+   "Warning", 
+   "The unconverged solution (identified as Substep 999999) is output for analysis debug purposes. Results at this time should not be used for any other purpose."
+  ], 
+  [
+   "Warning", 
+   "Large deformation effects are active which may have invalidated some of your applied supports such as displacement, cylindrical, frictionless, or compression only.  Refer to Troubleshooting in the Help System for more details."
+  ], 
+  [
+   "Warning", 
+   "An unknown error occurred during solution.  Check the Solver Output on the Solution Information object for possible causes."
+  ], 
+  [
+   "Warning", 
+   "The reference convergence value may be less than the threshold, you can overwrite the minimum reference value by specifying it under the nonlinear controls of analysis settings."
+  ], 
+  [
+   "Warning", 
+   "One or more MPC or Lagrange Multiplier formulation based contact regions or remote boundary conditions may have conflicts with other applied boundary conditions or other contact or symmetry regions. This may reduce solution accuracy. For MPC based remote points, setting the relaxation method may help eliminate overconstraint. Tip: You may graphical"
+  ], 
+  [
+   "Warning", 
+   "Prime Quad Mesher was disabled on some bodies due to scoping of unsupported controls. See User Guide for more details."
+  ], 
+  [
+   "Warning", 
+   "Prime Quad Mesher was disabled on some bodies due to scoping of unsupported controls. See User Guide for more details."
+  ]
+ ], 
+ "quads": 13536, 
+ "mesh_line_error": {
+  "z_mm": 0.00034878236677545843, 
+  "angle_deg": 0.068548463269353377
+ }, 
+ "steps": [
+  "meshed @5s", 
+  "mesh checked @5s", 
+  "setup done @14s", 
+  "failed, repeated with 375 steps @471s"
+ ], 
+ "support_methods": [
+  "Activate", 
+  "GetActivateAtLoadStep", 
+  "GetActivateAtLoadStepBC", 
+  "GetComponentActivateAtLoadStep", 
+  "GetComponentActivateAtLoadStepBC", 
+  "SetActivateAtLoadStep", 
+  "SetActivateAtLoadStepBC", 
+  "SetComponentActivateAtLoadStep", 
+  "SetComponentActivateAtLoadStepBC", 
+  "Activate", 
+  "GetActivateAtLoadStep", 
+  "GetActivateAtLoadStepBC", 
+  "GetComponentActivateAtLoadStep", 
+  "GetComponentActivateAtLoadStepBC", 
+  "SetActivateAtLoadStep", 
+  "SetActivateAtLoadStepBC", 
+  "SetComponentActivateAtLoadStep", 
+  "SetComponentActivateAtLoadStepBC"
+ ], 
+ "states_after": [
+  [
+   "Analysis Settings", 
+   "FullyDefined"
+  ], 
+  [
+   "Nodal Displacement", 
+   "FullyDefined"
+  ], 
+  [
+   "Nodal Displacement 2", 
+   "FullyDefined"
+  ], 
+  [
+   "Nodal Displacement 3", 
+   "FullyDefined"
+  ], 
+  [
+   "Nodal Displacement 4", 
+   "FullyDefined"
+  ], 
+  [
+   "Remote Displacement", 
+   "FullyDefined"
+  ], 
+  [
+   "Remote Displacement 2", 
+   "FullyDefined"
+  ], 
+  [
+   "Remote Displacement 3", 
+   "FullyDefined"
+  ], 
+  [
+   "Contact Step Control", 
+   "FullyDefined"
+  ], 
+  [
+   "Solution", 
+   "NotSolved"
+  ], 
+  [
+   "Solution Information", 
+   "NotSolved"
+  ], 
+  [
+   "Directional Deformation", 
+   "NotSolved"
+  ], 
+  [
+   "Directional Deformation 2", 
+   "NotSolved"
+  ], 
+  [
+   "Directional Deformation 3", 
+   "NotSolved"
+  ], 
+  [
+   "Directional Deformation 4", 
+   "NotSolved"
+  ], 
+  [
+   "Directional Deformation 5", 
+   "NotSolved"
+  ], 
+  [
+   "Directional Deformation 6", 
+   "NotSolved"
+  ], 
+  [
+   "Equivalent Plastic Strain", 
+   "NotSolved"
+  ], 
+  [
+   "Force Reaction", 
+   "NotSolved"
+  ], 
+  [
+   "Force Reaction 2", 
+   "NotSolved"
+  ], 
+  [
+   "Force Reaction 3", 
+   "NotSolved"
+  ], 
+  [
+   "Connection Group", 
+   "FullyDefined"
+  ], 
+  [
+   "BOTTOM_LINE", 
+   "FullyDefined"
+  ], 
+  [
+   "Z_NODE", 
+   "FullyDefined"
+  ], 
+  [
+   "TOP_A", 
+   "FullyDefined"
+  ], 
+  [
+   "TOP_B", 
+   "FullyDefined"
+  ], 
+  [
+   "END0", 
+   "FullyDefined"
+  ], 
+  [
+   "END1", 
+   "FullyDefined"
+  ], 
+  [
+   "END_A", 
+   "Meshed"
+  ], 
+  [
+   "END_B", 
+   "Meshed"
+  ], 
+  [
+   "MID", 
+   "Meshed"
+  ], 
+  [
+   "SYS\\INDENTER", 
+   "FullyDefined"
+  ]
+ ], 
+ "bodies": [
+  "END_A", 
+  "END_B", 
+  "MID", 
+  "INDENTER"
+ ], 
+ "nodes": 13945, 
+ "ns_log": [
+  [
+   "BOTTOM_LINE", 
+   281, 
+   281, 
+   0, 
+   0
+  ], 
+  [
+   "Z_NODE", 
+   1, 
+   1, 
+   0, 
+   0
+  ], 
+  [
+   "TOP_A", 
+   124, 
+   124, 
+   0, 
+   0
+  ], 
+  [
+   "TOP_B", 
+   124, 
+   124, 
+   0, 
+   0
+  ]
+ ], 
+ "tube_edges": 4
+}

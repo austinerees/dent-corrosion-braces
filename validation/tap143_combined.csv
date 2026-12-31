@@ -1,0 +1,4 @@
+specimen,L_ft,OD_in,t_nominal_in,t_UT_avg_in,t_effective_in,t_failed_region_in,dent_depth_in,dent_diameter_in,dent_from_end_B_ft,failure_from_end_B_ft,failure_mode,E_ksi,fy_static_ksi,fy_dynamic_ksi,fu_ksi,Pmeas_over_Pyld_effective,note
+01,19.6,18.00,0.375,0.313,0.270,0.265,0.50,8,3.167,3.0,local,25800,35.7,38.6,56.5,0.79,highly corroded; dent and local failure nearly coincide
+07,39.46,12.75,0.375,0.377,0.409,,1.5,8,19.125,19.125,global,29200,ND,50.0,67.1,0.69,low corrosion; close to a dent-only test
+08,26.63,10.75,0.375,0.315,0.239,,0.25,5,3.667,19.75,global,29400,39.2,44.7,72.9,0.85,medium corrosion plus a local high-corrosion region; report says the dent did not affect behaviour

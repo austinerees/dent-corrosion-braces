@@ -1,0 +1,358 @@
+{
+ "try_log": [], 
+ "probe": [
+  [
+   [
+    "ContactEnergy", 
+    "0 [J]"
+   ], 
+   [
+    "DampingEnergy", 
+    "0 [J]"
+   ], 
+   [
+    "ExternalEnergy", 
+    "0 [J]"
+   ], 
+   [
+    "HourglassEnergy", 
+    "0 [J]"
+   ], 
+   [
+    "InternalEnergy", 
+    "0 [J]"
+   ], 
+   [
+    "KineticEnergy", 
+    "0 [J]"
+   ], 
+   [
+    "MagnetostaticCoEnergy", 
+    "0 [J]"
+   ], 
+   [
+    "MaxMagnetostaticCoEnergyOverTime", 
+    "0 [J]"
+   ], 
+   [
+    "MaximumContactEnergy", 
+    "0 [J]"
+   ], 
+   [
+    "MaximumDampingEnergy", 
+    "0 [J]"
+   ], 
+   [
+    "MaximumExternalEnergy", 
+    "0 [J]"
+   ], 
+   [
+    "MaximumHourglassEnergy", 
+    "0 [J]"
+   ], 
+   [
+    "MaximumInternalEnergy", 
+    "0 [J]"
+   ], 
+   [
+    "MaximumKineticEnergy", 
+    "0 [J]"
+   ], 
+   [
+    "MaximumPotentialEnergy", 
+    "0 [J]"
+   ], 
+   [
+    "MaximumStrainEnergy", 
+    "22.567457211359049 [J]"
+   ], 
+   [
+    "MaximumTotalEnergy", 
+    "22.789527666072949 [J]"
+   ], 
+   [
+    "MinMagnetostaticCoEnergyOverTime", 
+    "0 [J]"
+   ], 
+   [
+    "MinimumContactEnergy", 
+    "0 [J]"
+   ], 
+   [
+    "MinimumDampingEnergy", 
+    "0 [J]"
+   ], 
+   [
+    "MinimumExternalEnergy", 
+    "0 [J]"
+   ], 
+   [
+    "MinimumHourglassEnergy", 
+    "0 [J]"
+   ], 
+   [
+    "MinimumInternalEnergy", 
+    "0 [J]"
+   ], 
+   [
+    "MinimumKineticEnergy", 
+    "0 [J]"
+   ], 
+   [
+    "MinimumPotentialEnergy", 
+    "0 [J]"
+   ], 
+   [
+    "MinimumStrainEnergy", 
+    "2.9475339594981987E-21 [J]"
+   ], 
+   [
+    "MinimumTotalEnergy", 
+    "2.9477539067479396E-21 [J]"
+   ], 
+   [
+    "PotentialEnergy", 
+    "0 [J]"
+   ], 
+   [
+    "StrainEnergy", 
+    "18.26142503846744 [J]"
+   ], 
+   [
+    "TotalEnergy", 
+    "18.262302085283938 [J]"
+   ]
+  ], 
+  [
+   [
+    "ContactEnergy", 
+    "0 [J]"
+   ], 
+   [
+    "DampingEnergy", 
+    "0 [J]"
+   ], 
+   [
+    "ExternalEnergy", 
+    "0 [J]"
+   ], 
+   [
+    "HourglassEnergy", 
+    "0 [J]"
+   ], 
+   [
+    "InternalEnergy", 
+    "0 [J]"
+   ], 
+   [
+    "KineticEnergy", 
+    "0 [J]"
+   ], 
+   [
+    "MagnetostaticCoEnergy", 
+    "0 [J]"
+   ], 
+   [
+    "MaxMagnetostaticCoEnergyOverTime", 
+    "0 [J]"
+   ], 
+   [
+    "MaximumContactEnergy", 
+    "0 [J]"
+   ], 
+   [
+    "MaximumDampingEnergy", 
+    "0 [J]"
+   ], 
+   [
+    "MaximumExternalEnergy", 
+    "0 [J]"
+   ], 
+   [
+    "MaximumHourglassEnergy", 
+    "0 [J]"
+   ], 
+   [
+    "MaximumInternalEnergy", 
+    "0 [J]"
+   ], 
+   [
+    "MaximumKineticEnergy", 
+    "0 [J]"
+   ], 
+   [
+    "MaximumPotentialEnergy", 
+    "0 [J]"
+   ], 
+   [
+    "MaximumStrainEnergy", 
+    "22.567457211359049 [J]"
+   ], 
+   [
+    "MaximumTotalEnergy", 
+    "22.789527666072949 [J]"
+   ], 
+   [
+    "MinMagnetostaticCoEnergyOverTime", 
+    "0 [J]"
+   ], 
+   [
+    "MinimumContactEnergy", 
+    "0 [J]"
+   ], 
+   [
+    "MinimumDampingEnergy", 
+    "0 [J]"
+   ], 
+   [
+    "MinimumExternalEnergy", 
+    "0 [J]"
+   ], 
+   [
+    "MinimumHourglassEnergy", 
+    "0 [J]"
+   ], 
+   [
+    "MinimumInternalEnergy", 
+    "0 [J]"
+   ], 
+   [
+    "MinimumKineticEnergy", 
+    "0 [J]"
+   ], 
+   [
+    "MinimumPotentialEnergy", 
+    "0 [J]"
+   ], 
+   [
+    "MinimumStrainEnergy", 
+    "2.9475339594981987E-21 [J]"
+   ], 
+   [
+    "MinimumTotalEnergy", 
+    "2.9477539067479396E-21 [J]"
+   ], 
+   [
+    "PotentialEnergy", 
+    "0 [J]"
+   ], 
+   [
+    "StrainEnergy", 
+    "22.567457211359049 [J]"
+   ], 
+   [
+    "TotalEnergy", 
+    "22.789527666072949 [J]"
+   ]
+  ]
+ ], 
+ "state": "Solved", 
+ "SENE": [
+  [
+   0, 
+   0, 
+   "Node Number\tSENE ()"
+  ], 
+  [
+   0, 
+   0, 
+   "Node Number\tSENE ()"
+  ]
+ ], 
+ "stab_object": [
+  [
+   0.00064513613028300133, 
+   9409, 
+   "Element Number\tStabilization Energy (J)"
+  ], 
+  [
+   0.21938356503750028, 
+   9409, 
+   "Element Number\tStabilization Energy (J)"
+  ]
+ ], 
+ "ok": true, 
+ "shape": {
+  "end": {
+   "diameter_change_mm": -3.6979000000000024, 
+   "bottom_line_move_mm": -8.431099999999999, 
+   "bottom_line_move_at_s_over_D": 0.062425531747562324, 
+   "diameter_change_at_s_over_D": 0.062425531747562324
+  }, 
+  "peak": {
+   "diameter_change_mm": -0.21940000000000015, 
+   "bottom_line_move_mm": -0.89410000000000001, 
+   "bottom_line_move_at_s_over_D": -0.06242553174756009, 
+   "diameter_change_at_s_over_D": 0.062425531747562324
+  }
+ }, 
+ "STEN": [
+  [
+   0.00064513613028300133, 
+   9409, 
+   "Element Number\tStabilization Energy ()"
+  ], 
+  [
+   0.21938356503750028, 
+   9409, 
+   "Element Number\tStabilization Energy ()"
+  ]
+ ], 
+ "probe_members": [
+  "ContactEnergy", 
+  "DampingEnergy", 
+  "ExternalEnergy", 
+  "HourglassEnergy", 
+  "InternalEnergy", 
+  "KineticEnergy", 
+  "MagnetostaticCoEnergy", 
+  "MaxMagnetostaticCoEnergyOverTime", 
+  "MaximumContactEnergy", 
+  "MaximumDampingEnergy", 
+  "MaximumExternalEnergy", 
+  "MaximumHourglassEnergy", 
+  "MaximumInternalEnergy", 
+  "MaximumKineticEnergy", 
+  "MaximumPotentialEnergy", 
+  "MaximumStrainEnergy", 
+  "MaximumTotalEnergy", 
+  "MinMagnetostaticCoEnergyOverTime", 
+  "MinimumContactEnergy", 
+  "MinimumDampingEnergy", 
+  "MinimumExternalEnergy", 
+  "MinimumHourglassEnergy", 
+  "MinimumInternalEnergy", 
+  "MinimumKineticEnergy", 
+  "MinimumPotentialEnergy", 
+  "MinimumStrainEnergy", 
+  "MinimumTotalEnergy", 
+  "PotentialEnergy", 
+  "StrainEnergy", 
+  "TotalEnergy"
+ ], 
+ "last_time": 5.0, 
+ "times": [
+  4.843999999999907, 
+  5.0
+ ], 
+ "energy_methods": [
+  "AddAcousticKineticEnergy", 
+  "AddAcousticKineticEnergyFrequencyResponse", 
+  "AddAcousticPotentialEnergy", 
+  "AddAcousticPotentialEnergyFrequencyResponse", 
+  "AddElementalStrainEnergy", 
+  "AddEnergyContribution", 
+  "AddEnergyDissipatedPerUnitVolume", 
+  "AddEnergyProbe", 
+  "AddMagneticCoenergy", 
+  "AddMullinsMaximumPreviousStrainEnergy", 
+  "AddStabilizationEnergy", 
+  "AddStructuralStrainEnergy", 
+  "AddThermalStrainEnergy"
+ ], 
+ "line_nodes": [
+  197, 
+  197, 
+  196
+ ]
+}

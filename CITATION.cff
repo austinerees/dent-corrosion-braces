@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use these files, please cite the paper and this repository."
+title: "Models, scripts and results: interaction of a dent and a corrosion patch in compressed tubular braces"
+version: "1.0"
+date-released: 2026-12-30
+authors:
+  - family-names: Elakpa
+    given-names: Augustine Ada
+    orcid: "https://orcid.org/0009-0006-3432-4443"
+  - family-names: Ediba
+    given-names: Emmanuel Ogbe

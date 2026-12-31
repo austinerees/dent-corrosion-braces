@@ -1,0 +1,259 @@
+{
+ "elasticity": "{'Shear Modulus': ['Pa', 80769230769.2308], 'Bulk Modulus': ['Pa', 175000000000.0], \"Poisson's Ratio\": ['', 0.29999999999999999], 'Temperature': ['C', 7.8886090522101181e-31], \"Young's Modulus\": ['Pa', 210000000000.0]}", 
+ "triangles": 0, 
+ "cases": [
+  {
+   "state": "Solved", 
+   "solve_s": 306.45998382568359, 
+   "peak_over_Py": 0.67972009299500991, 
+   "final_over_peak": 0.38889647823199236, 
+   "points": 36, 
+   "ok": true, 
+   "thickness_state": [
+    "FullyDefined", 
+    "UserDefined"
+   ], 
+   "shape": {
+    "end": {
+     "diameter_change_mm": -84.109999999999957, 
+     "bottom_line_move_mm": 307.97999999999996, 
+     "bottom_line_move_at_s_over_D": 0.3750119094488184, 
+     "diameter_change_at_s_over_D": 0.3750119094488184
+    }, 
+    "peak": {
+     "diameter_change_mm": -3.1817, 
+     "bottom_line_move_mm": 9.6105, 
+     "bottom_line_move_at_s_over_D": 0.50001190944881913, 
+     "diameter_change_at_s_over_D": 0.50001190944881913
+    }
+   }, 
+   "messages": [
+    [
+     "Warning", 
+     "The reference convergence value may be less than the threshold, you can overwrite the minimum reference value by specifying it under the nonlinear controls of analysis settings."
+    ], 
+    [
+     "Warning", 
+     "Material Damping defined in the materials selected in the section will not be considered. Initial material damping of the element will be used if it was defined before."
+    ]
+   ], 
+   "curve_method": "36 of 109 points read", 
+   "total_s": 442.19374084472656, 
+   "membrane_offset": "0.003175 [m]", 
+   "id": "D00_C50_S050_P180_m48", 
+   "patch_elements": 192, 
+   "force_balance_pct": 6.3884239489384948e-05, 
+   "peak_kN": 4768.4845828917742, 
+   "export_s": 128.89952850341797, 
+   "peak_shortening_mm": 12.800000000000004, 
+   "case": {
+    "width": 90.0, 
+    "id": "D00_C50_S050_P180_m48", 
+    "dc": 0.5, 
+    "phi": 180.0, 
+    "Lc": 1.0, 
+    "s": 0.5
+   }
+  }, 
+  {
+   "state": "Solved", 
+   "solve_s": 321.17230224609375, 
+   "peak_over_Py": 0.67971142370100379, 
+   "final_over_peak": 0.39690288066519114, 
+   "points": 36, 
+   "ok": true, 
+   "thickness_state": [
+    "FullyDefined", 
+    "UserDefined"
+   ], 
+   "shape": {
+    "end": {
+     "diameter_change_mm": -84.6, 
+     "bottom_line_move_mm": 306.09, 
+     "bottom_line_move_at_s_over_D": 1.125011909448819, 
+     "diameter_change_at_s_over_D": 1.125011909448819
+    }, 
+    "peak": {
+     "diameter_change_mm": -3.1807000000000007, 
+     "bottom_line_move_mm": 9.5136, 
+     "bottom_line_move_at_s_over_D": 1.0000119094488182, 
+     "diameter_change_at_s_over_D": 1.0000119094488182
+    }
+   }, 
+   "messages": [
+    [
+     "Error", 
+     "An unknown error occurred during solution.  Check the Solver Output on the Solution Information object for possible causes."
+    ], 
+    [
+     "Warning", 
+     "The reference convergence value may be less than the threshold, you can overwrite the minimum reference value by specifying it under the nonlinear controls of analysis settings."
+    ], 
+    [
+     "Warning", 
+     "Material Damping defined in the materials selected in the section will not be considered. Initial material damping of the element will be used if it was defined before."
+    ]
+   ], 
+   "curve_method": "36 of 109 points read", 
+   "total_s": 440.28690338134766, 
+   "membrane_offset": "0.003175 [m]", 
+   "id": "D00_C50_S100_P180_fine_m48", 
+   "patch_elements": 192, 
+   "force_balance_pct": 0.00010486715389188006, 
+   "peak_kN": 4768.4237646296115, 
+   "export_s": 113.89200592041016, 
+   "peak_shortening_mm": 12.800000000000004, 
+   "case": {
+    "width": 90.0, 
+    "id": "D00_C50_S100_P180_fine_m48", 
+    "dc": 0.5, 
+    "phi": 180.0, 
+    "Lc": 1.0, 
+    "s": 1.0
+   }
+  }
+ ], 
+ "tube_nodes": 11088, 
+ "normals_out_in": [
+  11040, 
+  0
+ ], 
+ "end_nodes": [
+  48, 
+  48
+ ], 
+ "ok": true, 
+ "hardening": [
+  [
+   "Isotropic Hardening", 
+   "{'Stress': ['Pa', 320000000.0, 357000000.0, 366100000.0, 541600000.0], 'Temperature': ['C', 0.0, 0.0, 0.0, 0.0], 'Plastic Strain': ['m m^-1', 0.0, 0.0040000000000000001, 0.019699999999999999, 0.1391]}"
+  ]
+ ], 
+ "cfg": {
+  "fine_steps": 100, 
+  "OD_mm": 508, 
+  "tag": "REF2_m48", 
+  "fy_MPa": 355, 
+  "check_MPa": 366.1, 
+  "Ri_mm": 241.3, 
+  "bow_mm": 10.7078279, 
+  "mid_size_mm": 31.75, 
+  "Rref_mm": 247.65, 
+  "target_mm": 1, 
+  "n_around": 48, 
+  "L_mm": 10707.8279, 
+  "shorten_mm": 28.0, 
+  "coarse_to_mm": 8.0, 
+  "zone_D": 4.5, 
+  "indenter_size_mm": 12, 
+  "offset_sign": 1, 
+  "cases": [
+   {
+    "width": 90.0, 
+    "id": "D00_C50_S050_P180_m48", 
+    "dc": 0.5, 
+    "phi": 180.0, 
+    "Lc": 1.0, 
+    "s": 0.5
+   }, 
+   {
+    "width": 90.0, 
+    "id": "D00_C50_S100_P180_fine_m48", 
+    "dc": 0.5, 
+    "phi": 180.0, 
+    "Lc": 1.0, 
+    "s": 1.0
+   }
+  ], 
+  "indenter_R_mm": 127, 
+  "steel": "S355_DNV2013", 
+  "t_mm": 12.7, 
+  "E_MPa": 210000, 
+  "end_size_mm": 71.881999999999991, 
+  "mu": 0.20000000000000001
+ }, 
+ "elements": 11040, 
+ "ends": "pinned", 
+ "z_ends": [
+  0.0, 
+  10.707827900000003
+ ], 
+ "quads": 11040, 
+ "mesh_line_error": {
+  "z_mm": 0.0015452065038089047, 
+  "angle_deg": 0.019094227488429816
+ }, 
+ "steps": [
+  "meshed @4s", 
+  "mesh checked @5s", 
+  "setup done @8s", 
+  "case D00_C50_S050_P180_m48 @450s", 
+  "case D00_C50_S100_P180_fine_m48 @890s"
+ ], 
+ "states": [
+  [
+   "Analysis Settings", 
+   "FullyDefined"
+  ], 
+  [
+   "Remote Displacement", 
+   "FullyDefined"
+  ], 
+  [
+   "Remote Displacement 2", 
+   "FullyDefined"
+  ], 
+  [
+   "Solution", 
+   "NotSolved"
+  ], 
+  [
+   "END0", 
+   "FullyDefined"
+  ], 
+  [
+   "END1", 
+   "FullyDefined"
+  ], 
+  [
+   "RP0", 
+   "FullyDefined"
+  ], 
+  [
+   "RP1", 
+   "FullyDefined"
+  ], 
+  [
+   "END_A", 
+   "Meshed"
+  ], 
+  [
+   "MID", 
+   "Meshed"
+  ], 
+  [
+   "END_B", 
+   "Meshed"
+  ]
+ ], 
+ "fr_attrs": [
+  "ClearGeneratedData", 
+  "DataModelObjectCategory", 
+  "ExportAnimation", 
+  "GetObjectData", 
+  "GetPropertyValue", 
+  "MaximumTotal", 
+  "MaximumXAxis", 
+  "MaximumYAxis", 
+  "MaximumZAxis", 
+  "ScaleFactorValue"
+ ], 
+ "bodies": [
+  "END_A", 
+  "END_B", 
+  "MID", 
+  "INDENTER"
+ ], 
+ "nodes": 11088, 
+ "tube_edges": 4
+}

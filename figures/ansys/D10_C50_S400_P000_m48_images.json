@@ -1,0 +1,137 @@
+{
+ "units_restored": true, 
+ "peak_time": 4.409999999999991, 
+ "evaluated": true, 
+ "bounds": [
+  [
+   "0 [mm mm^-1]", 
+   "0.002 [mm mm^-1]"
+  ], 
+  [
+   "0.002 [mm mm^-1]", 
+   "0.01 [mm mm^-1]"
+  ], 
+  [
+   "0.01 [mm mm^-1]", 
+   "0.02 [mm mm^-1]"
+  ], 
+  [
+   "0.02 [mm mm^-1]", 
+   "0.03 [mm mm^-1]"
+  ], 
+  [
+   "0.03 [mm mm^-1]", 
+   "0.04 [mm mm^-1]"
+  ], 
+  [
+   "0.04 [mm mm^-1]", 
+   "0.06 [mm mm^-1]"
+  ], 
+  [
+   "0.06 [mm mm^-1]", 
+   "0.08 [mm mm^-1]"
+  ], 
+  [
+   "0.08 [mm mm^-1]", 
+   "0.1 [mm mm^-1]"
+  ], 
+  [
+   "0.1 [mm mm^-1]", 
+   "0 [mm mm^-1]"
+  ]
+ ], 
+ "ok": true, 
+ "made": [
+  "sz_peak_in_legend", 
+  "sz_peak_in_3d", 
+  "sz_peak_in_2d", 
+  "sz_peak_in_whole", 
+  "sz_peak_all_legend", 
+  "sz_peak_all_3d", 
+  "sz_peak_all_2d", 
+  "sz_peak_all_whole", 
+  "ep_end_in_legend", 
+  "ep_end_in_3d", 
+  "ep_end_in_2d", 
+  "ep_end_in_whole", 
+  "ep_end_all_legend", 
+  "ep_end_all_3d", 
+  "ep_end_all_2d", 
+  "ep_end_all_whole"
+ ], 
+ "scaling": "True", 
+ "bands": "set", 
+ "legend_api": [
+  "AllScientificNotation", 
+  "ColorScheme", 
+  "Digits", 
+  "Equals", 
+  "ExportLegend", 
+  "GetBandColor", 
+  "GetBandColorAuto", 
+  "GetHashCode", 
+  "GetLowerBandValueAuto", 
+  "GetLowerBound", 
+  "GetType", 
+  "GetUpperBandValueAuto", 
+  "GetUpperBound", 
+  "HighFidelity", 
+  "LogarithmicScale", 
+  "MakeCopy", 
+  "MemberwiseClone", 
+  "NumberOfBands", 
+  "ReferenceEquals", 
+  "Reset", 
+  "ResetColors", 
+  "SemiTransparency", 
+  "SetBandColor", 
+  "SetBandColorAuto", 
+  "SetLowerBandValueAuto", 
+  "SetLowerBound", 
+  "SetUpperBandValueAuto", 
+  "SetUpperBound", 
+  "Subtitles", 
+  "Title", 
+  "Title2", 
+  "ToString"
+ ], 
+ "thickness": "on", 
+ "text": [
+  [
+   "ep_peak_in", 
+   "Equivalent Plastic Strain (m/m)"
+  ], 
+  [
+   "sz_peak_in", 
+   "Normal Stress (Pa)"
+  ], 
+  [
+   "ep_peak_out", 
+   "Equivalent Plastic Strain (m/m)"
+  ], 
+  [
+   "sz_peak_out", 
+   "Normal Stress (Pa)"
+  ], 
+  [
+   "ep_end_in", 
+   "Equivalent Plastic Strain (m/m)"
+  ], 
+  [
+   "sz_end_in", 
+   "Normal Stress (Pa)"
+  ], 
+  [
+   "ep_end_out", 
+   "Equivalent Plastic Strain (m/m)"
+  ], 
+  [
+   "sz_end_out", 
+   "Normal Stress (Pa)"
+  ]
+ ], 
+ "legend_doc": [
+  "SetLowerBound(self: CurrentLegendSettings, index: int, value: Quantity)\r\n    Sets lower bound value of the specified band.\r\n", 
+  "SetUpperBound(self: CurrentLegendSettings, index: int, value: Quantity)\r\n    Sets upper bound value of the specified band.\r\n"
+ ]
+}

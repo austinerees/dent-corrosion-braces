@@ -1,0 +1,15 @@
+{
+ "ok": true, 
+ "made": [
+  "mesh_dent", 
+  "mesh_all", 
+  "supports", 
+  "dent_strain", 
+  "dent_strain_all", 
+  "peak_strain", 
+  "peak_strain_all", 
+  "end_strain", 
+  "end_strain_all"
+ ], 
+ "peak_time": 4.199999999999996
+}

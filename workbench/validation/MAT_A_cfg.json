@@ -1,0 +1,61 @@
+{
+ "tag": "MAT_A",
+ "OD_mm": 165.2,
+ "t_mm": 7.1,
+ "Ri_mm": 75.5,
+ "Rref_mm": 79.05,
+ "L_mm": 600.0,
+ "bow_mm": 0.6,
+ "E_MPa": 205000.0,
+ "fy_MPa": 288.0,
+ "check_MPa": 288.0,
+ "steel": "TEST_POINTS",
+ "curve": [
+  [
+   0,
+   0.01,
+   0.13715340578979276
+  ],
+  [
+   288.0,
+   289.0,
+   534.75
+  ]
+ ],
+ "ends": "fixed",
+ "zone_D": 1.6646489104116224,
+ "mid_size_mm": 5.0,
+ "end_size_mm": 5.0,
+ "n_around": 96,
+ "indenter_R_mm": 16.52,
+ "indenter_size_mm": 10,
+ "mu": 0.2,
+ "target_mm": 1,
+ "coarse_to_mm": 0.3,
+ "shorten_mm": 12.0,
+ "fine_steps": 80,
+ "offset_sign": 1,
+ "yield_only": true,
+ "cases": [
+  {
+   "id": "MAT_D0H0-C0A",
+   "dc": 0.0
+  },
+  {
+   "id": "MAT_D3H60-C90A",
+   "dc": 0.4225352112676057,
+   "s": -1.6343825665859566,
+   "phi": 0,
+   "Lc": 0.36319612590799033,
+   "width": 90.0
+  },
+  {
+   "id": "MAT_D3H60-C180A",
+   "dc": 0.4225352112676057,
+   "s": -1.6343825665859566,
+   "phi": 0,
+   "Lc": 0.36319612590799033,
+   "width": 180.0
+  }
+ ]
+}

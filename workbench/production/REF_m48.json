@@ -1,0 +1,818 @@
+{
+ "elasticity": "{'Shear Modulus': ['Pa', 80769230769.2308], 'Bulk Modulus': ['Pa', 175000000000.0], \"Poisson's Ratio\": ['', 0.29999999999999999], 'Temperature': ['C', 7.8886090522101181e-31], \"Young's Modulus\": ['Pa', 210000000000.0]}", 
+ "triangles": 0, 
+ "cases": [
+  {
+   "state": "Solved", 
+   "solve_s": 172.95072937011719, 
+   "peak_over_Py": 0.78076240739073366, 
+   "final_over_peak": 0.66508179277530832, 
+   "points": 20, 
+   "ok": true, 
+   "shape": {
+    "end": {
+     "diameter_change_mm": -6.140000000000015, 
+     "bottom_line_move_mm": -191.25, 
+     "bottom_line_move_at_s_over_D": -7.7755905511315093e-06, 
+     "diameter_change_at_s_over_D": -7.7755905511315093e-06
+    }, 
+    "peak": {
+     "diameter_change_mm": 0.27700000000000102, 
+     "bottom_line_move_mm": -17.978, 
+     "bottom_line_move_at_s_over_D": -7.7755905511315093e-06, 
+     "diameter_change_at_s_over_D": -4.924495964566929
+    }
+   }, 
+   "messages": [
+    [
+     "Warning", 
+     "The reference convergence value may be less than the threshold, you can overwrite the minimum reference value by specifying it under the nonlinear controls of analysis settings."
+    ]
+   ], 
+   "curve_method": "20 of 47 points read", 
+   "total_s": 253.63422393798828, 
+   "id": "INTACT_m48", 
+   "force_balance_pct": 4.0711639823545106e-10, 
+   "peak_kN": 5477.3333036831573, 
+   "export_s": 72.770782470703125, 
+   "peak_shortening_mm": 14.499999999999977, 
+   "case": {
+    "id": "INTACT_m48", 
+    "dc": 0.0
+   }
+  }, 
+  {
+   "state": "Solved", 
+   "solve_s": 214.91679382324219, 
+   "peak_over_Py": 0.5612774362358417, 
+   "final_over_peak": 0.4799388453464421, 
+   "points": 19, 
+   "ok": true, 
+   "thickness_state": [
+    "FullyDefined", 
+    "UserDefined"
+   ], 
+   "shape": {
+    "end": {
+     "diameter_change_mm": -77.919999999999987, 
+     "bottom_line_move_mm": -213.04000000000002, 
+     "bottom_line_move_at_s_over_D": -7.7755905511315093e-06, 
+     "diameter_change_at_s_over_D": -0.12500777559055179
+    }, 
+    "peak": {
+     "diameter_change_mm": -4.012999999999998, 
+     "bottom_line_move_mm": -21.892000000000003, 
+     "bottom_line_move_at_s_over_D": -0.062507775590550582, 
+     "diameter_change_at_s_over_D": -0.062507775590550582
+    }
+   }, 
+   "messages": [
+    [
+     "Warning", 
+     "The reference convergence value may be less than the threshold, you can overwrite the minimum reference value by specifying it under the nonlinear controls of analysis settings."
+    ], 
+    [
+     "Warning", 
+     "Material Damping defined in the materials selected in the section will not be considered. Initial material damping of the element will be used if it was defined before."
+    ]
+   ], 
+   "curve_method": "19 of 47 points read", 
+   "total_s": 284.64969635009766, 
+   "membrane_offset": "0.003175 [m]", 
+   "id": "D00_C50_S000_P000_m48", 
+   "patch_elements": 192, 
+   "force_balance_pct": 3.8393348150062193e-06, 
+   "peak_kN": 3937.5661084588255, 
+   "export_s": 61.550270080566406, 
+   "peak_shortening_mm": 10.999999999999989, 
+   "case": {
+    "width": 90.0, 
+    "id": "D00_C50_S000_P000_m48", 
+    "dc": 0.5, 
+    "phi": 0.0, 
+    "Lc": 1.0, 
+    "s": 0.0
+   }
+  }, 
+  {
+   "state": "Solved", 
+   "solve_s": 261.34548950195313, 
+   "peak_over_Py": 0.67433158687107431, 
+   "final_over_peak": 0.40334022174269674, 
+   "points": 20, 
+   "ok": true, 
+   "thickness_state": [
+    "FullyDefined", 
+    "UserDefined"
+   ], 
+   "shape": {
+    "end": {
+     "diameter_change_mm": -80.639999999999958, 
+     "bottom_line_move_mm": 304.15999999999997, 
+     "bottom_line_move_at_s_over_D": 0.12501190944881885, 
+     "diameter_change_at_s_over_D": 0.12501190944881885
+    }, 
+    "peak": {
+     "diameter_change_mm": -4.225000000000001, 
+     "bottom_line_move_mm": 18.152, 
+     "bottom_line_move_at_s_over_D": -0.12500777559055179, 
+     "diameter_change_at_s_over_D": -0.12500777559055179
+    }
+   }, 
+   "messages": [
+    [
+     "Error", 
+     "An unknown error occurred during solution.  Check the Solver Output on the Solution Information object for possible causes."
+    ], 
+    [
+     "Warning", 
+     "The reference convergence value may be less than the threshold, you can overwrite the minimum reference value by specifying it under the nonlinear controls of analysis settings."
+    ], 
+    [
+     "Warning", 
+     "Material Damping defined in the materials selected in the section will not be considered. Initial material damping of the element will be used if it was defined before."
+    ]
+   ], 
+   "curve_method": "20 of 52 points read", 
+   "total_s": 345.45137023925781, 
+   "membrane_offset": "0.003175 [m]", 
+   "id": "D00_C50_S000_P180_m48", 
+   "patch_elements": 192, 
+   "force_balance_pct": 9.7456002863942073e-07, 
+   "peak_kN": 4730.6822453684172, 
+   "export_s": 75.822311401367188, 
+   "peak_shortening_mm": 12.999999999999982, 
+   "case": {
+    "width": 90.0, 
+    "id": "D00_C50_S000_P180_m48", 
+    "dc": 0.5, 
+    "phi": 180.0, 
+    "Lc": 1.0, 
+    "s": 0.0
+   }
+  }, 
+  {
+   "state": "Solved", 
+   "solve_s": 219.96443176269531, 
+   "peak_over_Py": 0.56176908107631429, 
+   "final_over_peak": 0.46783147148037957, 
+   "points": 20, 
+   "ok": true, 
+   "thickness_state": [
+    "FullyDefined", 
+    "UserDefined"
+   ], 
+   "shape": {
+    "end": {
+     "diameter_change_mm": -83.12, 
+     "bottom_line_move_mm": -212.98, 
+     "bottom_line_move_at_s_over_D": 0.50001190944881913, 
+     "diameter_change_at_s_over_D": 0.62501190944881968
+    }, 
+    "peak": {
+     "diameter_change_mm": -5.502999999999997, 
+     "bottom_line_move_mm": -30.025, 
+     "bottom_line_move_at_s_over_D": -0.062507775590550582, 
+     "diameter_change_at_s_over_D": 0.62501190944881968
+    }
+   }, 
+   "messages": [
+    [
+     "Warning", 
+     "The reference convergence value may be less than the threshold, you can overwrite the minimum reference value by specifying it under the nonlinear controls of analysis settings."
+    ], 
+    [
+     "Warning", 
+     "Material Damping defined in the materials selected in the section will not be considered. Initial material damping of the element will be used if it was defined before."
+    ]
+   ], 
+   "curve_method": "20 of 47 points read", 
+   "total_s": 301.09011077880859, 
+   "membrane_offset": "0.003175 [m]", 
+   "id": "D00_C50_S050_P000_m48", 
+   "patch_elements": 192, 
+   "force_balance_pct": 9.0826170625871614e-05, 
+   "peak_kN": 3941.0151764887582, 
+   "export_s": 72.809135437011719, 
+   "peak_shortening_mm": 11.499999999999988, 
+   "case": {
+    "width": 90.0, 
+    "id": "D00_C50_S050_P000_m48", 
+    "dc": 0.5, 
+    "phi": 0.0, 
+    "Lc": 1.0, 
+    "s": 0.5
+   }
+  }, 
+  {
+   "error": "Traceback (most recent call last):\n  File \"<ROOT>\\workbench\\production\\REF_m48_062531_files\\dp0\\global\\MECH\\599dbc33-a548-411c-8e30-ae3f8dfcf74f.py\", line 120, in <module>\n    if q[\"state\"] != \"Solved\": raise Exception(\"not solved\")\nException: not solved\n", 
+   "state": "SolveFailed", 
+   "solve_s": 258.24362945556641, 
+   "ok": false, 
+   "thickness_state": [
+    "FullyDefined", 
+    "UserDefined"
+   ], 
+   "messages": [
+    [
+     "Warning", 
+     "Probe is displaying an unconverged solution"
+    ], 
+    [
+     "Warning", 
+     "Probe is displaying an unconverged solution"
+    ], 
+    [
+     "Error", 
+     "An unknown error occurred during solution.  Check the Solver Output on the Solution Information object for possible causes."
+    ], 
+    [
+     "Warning", 
+     "Although the solution failed to solve completely at all time points, partial results at some points have been able to be solved.  Refer to Troubleshooting in the Help System for more details."
+    ], 
+    [
+     "Warning", 
+     "The solution failed to solve completely at all time points. Restart points are available to continue the analysis. "
+    ], 
+    [
+     "Warning", 
+     "The unconverged solution (identified as Substep 999999) is output for analysis debug purposes. Results at this time should not be used for any other purpose."
+    ], 
+    [
+     "Warning", 
+     "An unknown error occurred during solution.  Check the Solver Output on the Solution Information object for possible causes."
+    ], 
+    [
+     "Warning", 
+     "The reference convergence value may be less than the threshold, you can overwrite the minimum reference value by specifying it under the nonlinear controls of analysis settings."
+    ], 
+    [
+     "Warning", 
+     "Material Damping defined in the materials selected in the section will not be considered. Initial material damping of the element will be used if it was defined before."
+    ]
+   ], 
+   "total_s": 258.31211090087891, 
+   "membrane_offset": "0.003175 [m]", 
+   "id": "D00_C50_S050_P180_m48", 
+   "patch_elements": 192, 
+   "case": {
+    "width": 90.0, 
+    "id": "D00_C50_S050_P180_m48", 
+    "dc": 0.5, 
+    "phi": 180.0, 
+    "Lc": 1.0, 
+    "s": 0.5
+   }
+  }, 
+  {
+   "state": "Solved", 
+   "solve_s": 288.86380767822266, 
+   "peak_over_Py": 0.56432736997374611, 
+   "final_over_peak": 0.45729219406389271, 
+   "points": 23, 
+   "ok": true, 
+   "thickness_state": [
+    "FullyDefined", 
+    "UserDefined"
+   ], 
+   "shape": {
+    "end": {
+     "diameter_change_mm": -83.460000000000036, 
+     "bottom_line_move_mm": -211.60999999999999, 
+     "bottom_line_move_at_s_over_D": 0.93751190944881879, 
+     "diameter_change_at_s_over_D": 1.125011909448819
+    }, 
+    "peak": {
+     "diameter_change_mm": -5.042000000000002, 
+     "bottom_line_move_mm": -26.879, 
+     "bottom_line_move_at_s_over_D": 0.062511909448819403, 
+     "diameter_change_at_s_over_D": 0.87501190944881935
+    }
+   }, 
+   "messages": [
+    [
+     "Error", 
+     "An unknown error occurred during solution.  Check the Solver Output on the Solution Information object for possible causes."
+    ], 
+    [
+     "Warning", 
+     "The reference convergence value may be less than the threshold, you can overwrite the minimum reference value by specifying it under the nonlinear controls of analysis settings."
+    ], 
+    [
+     "Warning", 
+     "Material Damping defined in the materials selected in the section will not be considered. Initial material damping of the element will be used if it was defined before."
+    ]
+   ], 
+   "curve_method": "23 of 54 points read", 
+   "total_s": 381.75182342529297, 
+   "membrane_offset": "0.003175 [m]", 
+   "id": "D00_C50_S100_P000_m48", 
+   "patch_elements": 192, 
+   "force_balance_pct": 6.7766652591963068e-05, 
+   "peak_kN": 3958.9625070027555, 
+   "export_s": 84.755508422851563, 
+   "peak_shortening_mm": 11.349999999999991, 
+   "case": {
+    "width": 90.0, 
+    "id": "D00_C50_S100_P000_m48", 
+    "dc": 0.5, 
+    "phi": 0.0, 
+    "Lc": 1.0, 
+    "s": 1.0
+   }
+  }, 
+  {
+   "state": "Solved", 
+   "solve_s": 259.33187103271484, 
+   "peak_over_Py": 0.67641396261736642, 
+   "final_over_peak": 0.39432805958918632, 
+   "points": 21, 
+   "ok": true, 
+   "thickness_state": [
+    "FullyDefined", 
+    "UserDefined"
+   ], 
+   "shape": {
+    "end": {
+     "diameter_change_mm": -84.849999999999966, 
+     "bottom_line_move_mm": 306.47999999999996, 
+     "bottom_line_move_at_s_over_D": 1.125011909448819, 
+     "diameter_change_at_s_over_D": 1.125011909448819
+    }, 
+    "peak": {
+     "diameter_change_mm": -4.142000000000001, 
+     "bottom_line_move_mm": 16.939, 
+     "bottom_line_move_at_s_over_D": 1.125011909448819, 
+     "diameter_change_at_s_over_D": 1.125011909448819
+    }
+   }, 
+   "messages": [
+    [
+     "Error", 
+     "An unknown error occurred during solution.  Check the Solver Output on the Solution Information object for possible causes."
+    ], 
+    [
+     "Warning", 
+     "The reference convergence value may be less than the threshold, you can overwrite the minimum reference value by specifying it under the nonlinear controls of analysis settings."
+    ], 
+    [
+     "Warning", 
+     "Material Damping defined in the materials selected in the section will not be considered. Initial material damping of the element will be used if it was defined before."
+    ]
+   ], 
+   "curve_method": "21 of 54 points read", 
+   "total_s": 331.32733917236328, 
+   "membrane_offset": "0.003175 [m]", 
+   "id": "D00_C50_S100_P180_m48", 
+   "patch_elements": 192, 
+   "force_balance_pct": 0.001742864781196994, 
+   "peak_kN": 4745.290871395976, 
+   "export_s": 63.706008911132813, 
+   "peak_shortening_mm": 12.999999999999982, 
+   "case": {
+    "width": 90.0, 
+    "id": "D00_C50_S100_P180_m48", 
+    "dc": 0.5, 
+    "phi": 180.0, 
+    "Lc": 1.0, 
+    "s": 1.0
+   }
+  }, 
+  {
+   "state": "Solved", 
+   "solve_s": 221.00554656982422, 
+   "peak_over_Py": 0.56423171206499112, 
+   "final_over_peak": 0.45520530153167638, 
+   "points": 21, 
+   "ok": true, 
+   "thickness_state": [
+    "FullyDefined", 
+    "UserDefined"
+   ], 
+   "shape": {
+    "end": {
+     "diameter_change_mm": -83.45999999999998, 
+     "bottom_line_move_mm": -209.96, 
+     "bottom_line_move_at_s_over_D": 1.125011909448819, 
+     "diameter_change_at_s_over_D": 1.8125119094488198
+    }, 
+    "peak": {
+     "diameter_change_mm": -3.865000000000002, 
+     "bottom_line_move_mm": -20.742, 
+     "bottom_line_move_at_s_over_D": 0.50001190944881913, 
+     "diameter_change_at_s_over_D": 1.9375119094488187
+    }
+   }, 
+   "messages": [
+    [
+     "Warning", 
+     "The reference convergence value may be less than the threshold, you can overwrite the minimum reference value by specifying it under the nonlinear controls of analysis settings."
+    ], 
+    [
+     "Warning", 
+     "Material Damping defined in the materials selected in the section will not be considered. Initial material damping of the element will be used if it was defined before."
+    ]
+   ], 
+   "curve_method": "21 of 57 points read", 
+   "total_s": 285.72451782226563, 
+   "membrane_offset": "0.003175 [m]", 
+   "id": "D00_C50_S200_P000_m48", 
+   "patch_elements": 192, 
+   "force_balance_pct": 0.00021806691101024182, 
+   "peak_kN": 3958.2914318531011, 
+   "export_s": 60.482536315917969, 
+   "peak_shortening_mm": 10.999999999999989, 
+   "case": {
+    "width": 90.0, 
+    "id": "D00_C50_S200_P000_m48", 
+    "dc": 0.5, 
+    "phi": 0.0, 
+    "Lc": 1.0, 
+    "s": 2.0
+   }
+  }, 
+  {
+   "state": "Solved", 
+   "solve_s": 249.90181732177734, 
+   "peak_over_Py": 0.67932338440240936, 
+   "final_over_peak": 0.39223365126702842, 
+   "points": 21, 
+   "ok": true, 
+   "thickness_state": [
+    "FullyDefined", 
+    "UserDefined"
+   ], 
+   "shape": {
+    "end": {
+     "diameter_change_mm": -87.759999999999991, 
+     "bottom_line_move_mm": 305.26, 
+     "bottom_line_move_at_s_over_D": 1.8750119094488193, 
+     "diameter_change_at_s_over_D": 1.8750119094488193
+    }, 
+    "peak": {
+     "diameter_change_mm": -3.9239999999999995, 
+     "bottom_line_move_mm": 14.854, 
+     "bottom_line_move_at_s_over_D": 2.1250119094488187, 
+     "diameter_change_at_s_over_D": 2.1250119094488187
+    }
+   }, 
+   "messages": [
+    [
+     "Error", 
+     "An unknown error occurred during solution.  Check the Solver Output on the Solution Information object for possible causes."
+    ], 
+    [
+     "Warning", 
+     "The reference convergence value may be less than the threshold, you can overwrite the minimum reference value by specifying it under the nonlinear controls of analysis settings."
+    ], 
+    [
+     "Warning", 
+     "Material Damping defined in the materials selected in the section will not be considered. Initial material damping of the element will be used if it was defined before."
+    ]
+   ], 
+   "curve_method": "21 of 54 points read", 
+   "total_s": 316.80480194091797, 
+   "membrane_offset": "0.003175 [m]", 
+   "id": "D00_C50_S200_P180_m48", 
+   "patch_elements": 192, 
+   "force_balance_pct": 0.0013232244087262408, 
+   "peak_kN": 4765.7015272969611, 
+   "export_s": 61.637489318847656, 
+   "peak_shortening_mm": 12.999999999999982, 
+   "case": {
+    "width": 90.0, 
+    "id": "D00_C50_S200_P180_m48", 
+    "dc": 0.5, 
+    "phi": 180.0, 
+    "Lc": 1.0, 
+    "s": 2.0
+   }
+  }, 
+  {
+   "state": "Solved", 
+   "solve_s": 207.99550628662109, 
+   "peak_over_Py": 0.57996315375131158, 
+   "final_over_peak": 0.45894670749937244, 
+   "points": 22, 
+   "ok": true, 
+   "thickness_state": [
+    "FullyDefined", 
+    "UserDefined"
+   ], 
+   "shape": {
+    "end": {
+     "diameter_change_mm": -83.78000000000003, 
+     "bottom_line_move_mm": -194.70000000000002, 
+     "bottom_line_move_at_s_over_D": 2.7500119094488187, 
+     "diameter_change_at_s_over_D": 3.8124922244094486
+    }, 
+    "peak": {
+     "diameter_change_mm": -4.753, 
+     "bottom_line_move_mm": -22.804000000000002, 
+     "bottom_line_move_at_s_over_D": 1.8750119094488193, 
+     "diameter_change_at_s_over_D": 3.874992224409448
+    }
+   }, 
+   "messages": [
+    [
+     "Warning", 
+     "The reference convergence value may be less than the threshold, you can overwrite the minimum reference value by specifying it under the nonlinear controls of analysis settings."
+    ], 
+    [
+     "Warning", 
+     "Material Damping defined in the materials selected in the section will not be considered. Initial material damping of the element will be used if it was defined before."
+    ]
+   ], 
+   "curve_method": "22 of 54 points read", 
+   "total_s": 295.88994598388672, 
+   "membrane_offset": "0.003175 [m]", 
+   "id": "D00_C50_S400_P000_m48", 
+   "patch_elements": 192, 
+   "force_balance_pct": 0.0031832487412826382, 
+   "peak_kN": 4068.6532380156136, 
+   "export_s": 81.729164123535156, 
+   "peak_shortening_mm": 11.499999999999988, 
+   "case": {
+    "width": 90.0, 
+    "id": "D00_C50_S400_P000_m48", 
+    "dc": 0.5, 
+    "phi": 0.0, 
+    "Lc": 1.0, 
+    "s": 4.0
+   }
+  }, 
+  {
+   "state": "Solved", 
+   "solve_s": 231.9681396484375, 
+   "peak_over_Py": 0.68318428102027151, 
+   "final_over_peak": 0.41280529585584991, 
+   "points": 20, 
+   "ok": true, 
+   "thickness_state": [
+    "FullyDefined", 
+    "UserDefined"
+   ], 
+   "shape": {
+    "end": {
+     "diameter_change_mm": -85.759999999999991, 
+     "bottom_line_move_mm": 280.64, 
+     "bottom_line_move_at_s_over_D": 3.874992224409448, 
+     "diameter_change_at_s_over_D": 3.874992224409448
+    }, 
+    "peak": {
+     "diameter_change_mm": -3.608199999999999, 
+     "bottom_line_move_mm": 10.908, 
+     "bottom_line_move_at_s_over_D": 3.9374922244094495, 
+     "diameter_change_at_s_over_D": 4.062492224409448
+    }
+   }, 
+   "messages": [
+    [
+     "Warning", 
+     "The reference convergence value may be less than the threshold, you can overwrite the minimum reference value by specifying it under the nonlinear controls of analysis settings."
+    ], 
+    [
+     "Warning", 
+     "Material Damping defined in the materials selected in the section will not be considered. Initial material damping of the element will be used if it was defined before."
+    ]
+   ], 
+   "curve_method": "20 of 51 points read", 
+   "total_s": 311.06160736083984, 
+   "membrane_offset": "0.003175 [m]", 
+   "id": "D00_C50_S400_P180_m48", 
+   "patch_elements": 192, 
+   "force_balance_pct": 0.00043369802520947339, 
+   "peak_kN": 4792.7871264842579, 
+   "export_s": 70.834144592285156, 
+   "peak_shortening_mm": 12.999999999999982, 
+   "case": {
+    "width": 90.0, 
+    "id": "D00_C50_S400_P180_m48", 
+    "dc": 0.5, 
+    "phi": 180.0, 
+    "Lc": 1.0, 
+    "s": 4.0
+   }
+  }
+ ], 
+ "tube_nodes": 11088, 
+ "normals_out_in": [
+  11040, 
+  0
+ ], 
+ "end_nodes": [
+  48, 
+  48
+ ], 
+ "ok": false, 
+ "hardening": [
+  [
+   "Isotropic Hardening", 
+   "{'Stress': ['Pa', 320000000.0, 357000000.0, 366100000.0, 541600000.0], 'Temperature': ['C', 0.0, 0.0, 0.0, 0.0], 'Plastic Strain': ['m m^-1', 0.0, 0.0040000000000000001, 0.019699999999999999, 0.1391]}"
+  ]
+ ], 
+ "cfg": {
+  "fine_steps": 40, 
+  "OD_mm": 508, 
+  "tag": "REF_m48", 
+  "fy_MPa": 355, 
+  "check_MPa": 366.1, 
+  "Ri_mm": 241.3, 
+  "bow_mm": 10.7078279, 
+  "mid_size_mm": 31.75, 
+  "Rref_mm": 247.65, 
+  "target_mm": 1, 
+  "n_around": 48, 
+  "L_mm": 10707.8279, 
+  "shorten_mm": 28.0, 
+  "coarse_to_mm": 8.0, 
+  "zone_D": 4.5, 
+  "indenter_size_mm": 12, 
+  "offset_sign": 1, 
+  "cases": [
+   {
+    "id": "INTACT_m48", 
+    "dc": 0.0
+   }, 
+   {
+    "width": 90.0, 
+    "id": "D00_C50_S000_P000_m48", 
+    "dc": 0.5, 
+    "phi": 0.0, 
+    "Lc": 1.0, 
+    "s": 0.0
+   }, 
+   {
+    "width": 90.0, 
+    "id": "D00_C50_S000_P180_m48", 
+    "dc": 0.5, 
+    "phi": 180.0, 
+    "Lc": 1.0, 
+    "s": 0.0
+   }, 
+   {
+    "width": 90.0, 
+    "id": "D00_C50_S050_P000_m48", 
+    "dc": 0.5, 
+    "phi": 0.0, 
+    "Lc": 1.0, 
+    "s": 0.5
+   }, 
+   {
+    "width": 90.0, 
+    "id": "D00_C50_S050_P180_m48", 
+    "dc": 0.5, 
+    "phi": 180.0, 
+    "Lc": 1.0, 
+    "s": 0.5
+   }, 
+   {
+    "width": 90.0, 
+    "id": "D00_C50_S100_P000_m48", 
+    "dc": 0.5, 
+    "phi": 0.0, 
+    "Lc": 1.0, 
+    "s": 1.0
+   }, 
+   {
+    "width": 90.0, 
+    "id": "D00_C50_S100_P180_m48", 
+    "dc": 0.5, 
+    "phi": 180.0, 
+    "Lc": 1.0, 
+    "s": 1.0
+   }, 
+   {
+    "width": 90.0, 
+    "id": "D00_C50_S200_P000_m48", 
+    "dc": 0.5, 
+    "phi": 0.0, 
+    "Lc": 1.0, 
+    "s": 2.0
+   }, 
+   {
+    "width": 90.0, 
+    "id": "D00_C50_S200_P180_m48", 
+    "dc": 0.5, 
+    "phi": 180.0, 
+    "Lc": 1.0, 
+    "s": 2.0
+   }, 
+   {
+    "width": 90.0, 
+    "id": "D00_C50_S400_P000_m48", 
+    "dc": 0.5, 
+    "phi": 0.0, 
+    "Lc": 1.0, 
+    "s": 4.0
+   }, 
+   {
+    "width": 90.0, 
+    "id": "D00_C50_S400_P180_m48", 
+    "dc": 0.5, 
+    "phi": 180.0, 
+    "Lc": 1.0, 
+    "s": 4.0
+   }
+  ], 
+  "indenter_R_mm": 127, 
+  "steel": "S355_DNV2013", 
+  "t_mm": 12.7, 
+  "E_MPa": 210000, 
+  "end_size_mm": 71.881999999999991, 
+  "mu": 0.20000000000000001
+ }, 
+ "elements": 11040, 
+ "ends": "pinned", 
+ "z_ends": [
+  0.0, 
+  10.707827900000003
+ ], 
+ "quads": 11040, 
+ "mesh_line_error": {
+  "z_mm": 0.0015452065038089047, 
+  "angle_deg": 0.019094227488429816
+ }, 
+ "steps": [
+  "meshed @5s", 
+  "mesh checked @6s", 
+  "setup done @9s", 
+  "case INTACT_m48 @263s", 
+  "case D00_C50_S000_P000_m48 @548s", 
+  "case D00_C50_S000_P180_m48 @893s", 
+  "case D00_C50_S050_P000_m48 @1194s", 
+  "case D00_C50_S050_P180_m48 @1452s", 
+  "case D00_C50_S100_P000_m48 @1834s", 
+  "case D00_C50_S100_P180_m48 @2165s", 
+  "case D00_C50_S200_P000_m48 @2451s", 
+  "case D00_C50_S200_P180_m48 @2768s", 
+  "case D00_C50_S400_P000_m48 @3064s", 
+  "case D00_C50_S400_P180_m48 @3375s"
+ ], 
+ "states": [
+  [
+   "Analysis Settings", 
+   "FullyDefined"
+  ], 
+  [
+   "Remote Displacement", 
+   "FullyDefined"
+  ], 
+  [
+   "Remote Displacement 2", 
+   "FullyDefined"
+  ], 
+  [
+   "Solution", 
+   "NotSolved"
+  ], 
+  [
+   "END0", 
+   "FullyDefined"
+  ], 
+  [
+   "END1", 
+   "FullyDefined"
+  ], 
+  [
+   "RP0", 
+   "FullyDefined"
+  ], 
+  [
+   "RP1", 
+   "FullyDefined"
+  ], 
+  [
+   "END_A", 
+   "Meshed"
+  ], 
+  [
+   "MID", 
+   "Meshed"
+  ], 
+  [
+   "END_B", 
+   "Meshed"
+  ]
+ ], 
+ "fr_attrs": [
+  "ClearGeneratedData", 
+  "DataModelObjectCategory", 
+  "ExportAnimation", 
+  "GetObjectData", 
+  "GetPropertyValue", 
+  "MaximumTotal", 
+  "MaximumXAxis", 
+  "MaximumYAxis", 
+  "MaximumZAxis", 
+  "ScaleFactorValue"
+ ], 
+ "bodies": [
+  "END_A", 
+  "END_B", 
+  "MID", 
+  "INDENTER"
+ ], 
+ "nodes": 11088, 
+ "tube_edges": 4
+}

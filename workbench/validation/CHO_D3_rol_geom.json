@@ -1,0 +1,41 @@
+{
+ "END_A": "lofted", 
+ "END_B": "lofted", 
+ "share_options": [
+  "None", 
+  "Share", 
+  "Merge", 
+  "Groups"
+ ], 
+ "ok": true, 
+ "expected_area": 0.21859201683677781, 
+ "MID": "lofted", 
+ "share": "Share", 
+ "bodies": [
+  [
+   "END_A", 
+   1, 
+   2, 
+   0.089423580463354163
+  ], 
+  [
+   "MID", 
+   1, 
+   2, 
+   0.039744594906571812
+  ], 
+  [
+   "END_B", 
+   1, 
+   2, 
+   0.089423580463354163
+  ], 
+  [
+   "INDENTER", 
+   1, 
+   2, 
+   0.0024427404354982782
+  ]
+ ], 
+ "tube_area": 0.21859175583328014
+}

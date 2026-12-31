@@ -1,0 +1,230 @@
+{
+ "indenter_force_Y_t1": "-8058.7024597830259 [N]", 
+ "indenter_force_Y_t2": "0 [N]", 
+ "triangles": 0, 
+ "mirror_gap_mm": 7.4455304335113714e-06, 
+ "state": "Solved", 
+ "tube_nodes": 19944, 
+ "normals_out_in": [
+  19872, 
+  0
+ ], 
+ "travel_mm": 9.052796155782616, 
+ "ok": true, 
+ "contact_state": "FullyDefined", 
+ "cfg": {
+  "Pu_over_Py_test": 0.46139999999999998, 
+  "bow_table_mm": 5.8, 
+  "OD_mm": 50.980000000000004, 
+  "tag": "CHO_D2", 
+  "fy_MPa": 504.0, 
+  "Ri_mm": 24.28, 
+  "bow_mm": 5.2244, 
+  "mid_size_mm": 2.124166666666667, 
+  "Rref_mm": 24.885, 
+  "target_mm": 6.2213, 
+  "n_around": 72, 
+  "L_mm": 1000.0, 
+  "zone_D": 2.5, 
+  "indenter_size_mm": 2.6693043033333335, 
+  "indenter_R_mm": 5.098000000000001, 
+  "steel": "TEST_NEAR_FLAT", 
+  "t_mm": 1.21, 
+  "E_MPa": 212000.0, 
+  "end_size_mm": 4.809433962264151, 
+  "align_tol": 0.10000000000000001, 
+  "mu": 0.20000000000000001
+ }, 
+ "elements": 20221, 
+ "n_bottom": 277, 
+ "tries": [
+  [
+   8.005600000000001, 
+   5.4195, 
+   553.86545562744141
+  ], 
+  [
+   8.887580000000002, 
+   6.0948, 
+   802.32598114013672
+  ], 
+  [
+   9.052796155782616, 
+   6.2208000000000006, 
+   759.74344635009766
+  ]
+ ], 
+ "messages": [
+  [
+   "Warning", 
+   "Large deformation effects are active which may have invalidated some of your applied supports such as displacement, cylindrical, frictionless, or compression only.  Refer to Troubleshooting in the Help System for more details."
+  ], 
+  [
+   "Warning", 
+   "The reference convergence value may be less than the threshold, you can overwrite the minimum reference value by specifying it under the nonlinear controls of analysis settings."
+  ], 
+  [
+   "Warning", 
+   "One or more MPC or Lagrange Multiplier formulation based contact regions or remote boundary conditions may have conflicts with other applied boundary conditions or other contact or symmetry regions. This may reduce solution accuracy. For MPC based remote points, setting the relaxation method may help eliminate overconstraint. Tip: You may graphical"
+  ]
+ ], 
+ "dent_over_target": 0.9999196309453009, 
+ "max_disp_mm": 8.985099999999999, 
+ "asymmetry_mm": 0.0064000000000001556, 
+ "quads": 19872, 
+ "permanent_dent_mm": 6.2208000000000006, 
+ "mesh_line_error": {
+  "z_mm": 0.045224857951424495, 
+  "angle_deg": 0.036173891468962438
+ }, 
+ "steps": [
+  "meshed @6s", 
+  "mesh checked @6s", 
+  "setup done @11s", 
+  "try 1 travel 8.006 dent 5.420 @565s", 
+  "try 2 travel 8.888 dent 6.095 @1368s", 
+  "try 3 travel 9.053 dent 6.221 @2128s", 
+  "exported @2136s"
+ ], 
+ "peak_plastic_strain": "0.14279079389070062 [m m^-1]", 
+ "states_after": [
+  [
+   "Analysis Settings", 
+   "FullyDefined"
+  ], 
+  [
+   "Nodal Displacement", 
+   "FullyDefined"
+  ], 
+  [
+   "Nodal Displacement 2", 
+   "FullyDefined"
+  ], 
+  [
+   "Nodal Displacement 3", 
+   "FullyDefined"
+  ], 
+  [
+   "Nodal Displacement 4", 
+   "FullyDefined"
+  ], 
+  [
+   "Remote Displacement", 
+   "FullyDefined"
+  ], 
+  [
+   "Solution", 
+   "NotSolved"
+  ], 
+  [
+   "Solution Information", 
+   "NotSolved"
+  ], 
+  [
+   "Directional Deformation", 
+   "NotSolved"
+  ], 
+  [
+   "Directional Deformation 2", 
+   "NotSolved"
+  ], 
+  [
+   "Directional Deformation 3", 
+   "NotSolved"
+  ], 
+  [
+   "Directional Deformation 4", 
+   "NotSolved"
+  ], 
+  [
+   "Directional Deformation 5", 
+   "NotSolved"
+  ], 
+  [
+   "Directional Deformation 6", 
+   "NotSolved"
+  ], 
+  [
+   "Equivalent Plastic Strain", 
+   "NotSolved"
+  ], 
+  [
+   "Force Reaction", 
+   "NotSolved"
+  ], 
+  [
+   "Connection Group", 
+   "FullyDefined"
+  ], 
+  [
+   "BOTTOM_LINE", 
+   "FullyDefined"
+  ], 
+  [
+   "Z_NODE", 
+   "FullyDefined"
+  ], 
+  [
+   "TOP_A", 
+   "FullyDefined"
+  ], 
+  [
+   "TOP_B", 
+   "FullyDefined"
+  ], 
+  [
+   "END_A", 
+   "Meshed"
+  ], 
+  [
+   "END_B", 
+   "Meshed"
+  ], 
+  [
+   "MID", 
+   "Meshed"
+  ], 
+  [
+   "SYS\\INDENTER", 
+   "FullyDefined"
+  ]
+ ], 
+ "bodies": [
+  "END_A", 
+  "END_B", 
+  "MID", 
+  "INDENTER"
+ ], 
+ "nodes": 20305, 
+ "ns_log": [
+  [
+   "BOTTOM_LINE", 
+   277, 
+   277, 
+   0, 
+   0
+  ], 
+  [
+   "Z_NODE", 
+   1, 
+   1, 
+   0, 
+   0
+  ], 
+  [
+   "TOP_A", 
+   114, 
+   114, 
+   0, 
+   0
+  ], 
+  [
+   "TOP_B", 
+   114, 
+   114, 
+   0, 
+   0
+  ]
+ ], 
+ "tube_edges": 4
+}

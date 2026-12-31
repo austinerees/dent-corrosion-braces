@@ -1,0 +1,23 @@
+{
+ "tag": "CHO_D2",
+ "OD_mm": 50.980000000000004,
+ "t_mm": 1.21,
+ "Ri_mm": 24.28,
+ "L_mm": 1000.0,
+ "bow_mm": 5.2244,
+ "E_MPa": 212000.0,
+ "fy_MPa": 504.0,
+ "steel": "TEST_NEAR_FLAT",
+ "target_mm": 6.2213,
+ "zone_D": 2.5,
+ "indenter_R_mm": 5.098000000000001,
+ "indenter_size_mm": 2.6693043033333335,
+ "mu": 0.2,
+ "n_around": 72,
+ "mid_size_mm": 2.124166666666667,
+ "end_size_mm": 4.809433962264151,
+ "Pu_over_Py_test": 0.4614,
+ "align_tol": 0.1,
+ "bow_table_mm": 5.8,
+ "Rref_mm": 24.885
+}

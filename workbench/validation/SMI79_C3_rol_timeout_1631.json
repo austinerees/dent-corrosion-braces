@@ -1,0 +1,402 @@
+{
+ "nodes_before_merge": 9811, 
+ "contact_active": [
+  "True", 
+  "True", 
+  "False", 
+  "False", 
+  "False", 
+  "FullyDefined", 
+  "Contact Region"
+ ], 
+ "triangles": 0, 
+ "failed_solves": [
+  [
+   5.061397233747536, 
+   100, 
+   "SolveFailed", 
+   [
+    [
+     "Warning", 
+     "Probe is displaying an unconverged solution"
+    ], 
+    [
+     "Warning", 
+     "Probe is displaying an unconverged solution"
+    ], 
+    [
+     "Error", 
+     "An unknown error occurred during solution.  Check the Solver Output on the Solution Information object for possible causes."
+    ], 
+    [
+     "Warning", 
+     "Although the solution failed to solve completely at all time points, partial results at some points have been able to be solved.  Refer to Troubleshooting in the Help System for more details."
+    ], 
+    [
+     "Warning", 
+     "The solution failed to solve completely at all time points. Restart points are available to continue the analysis. "
+    ], 
+    [
+     "Warning", 
+     "The unconverged solution (identified as Substep 999999) is output for analysis debug purposes. Results at this time should not be used for any other purpose."
+    ], 
+    [
+     "Warning", 
+     "An unknown error occurred during solution.  Check the Solver Output on the Solution Information object for possible causes."
+    ], 
+    [
+     "Warning", 
+     "The reference convergence value may be less than the threshold, you can overwrite the minimum reference value by specifying it under the nonlinear controls of analysis settings."
+    ], 
+    [
+     "Warning", 
+     "One or more MPC or Lagrange Multiplier formulation based contact regions or remote boundary conditions may have conflicts with other applied boundary conditions or other contact or symmetry regions. This may reduce solution accuracy. For MPC based remote points, setting the relaxation method may help eliminate overconstraint. Tip: You may graphical"
+    ], 
+    [
+     "Warning", 
+     "Two or more remote boundary conditions are sharing a common face, edge, or vertex.   This behavior can cause solver overconstraint and is not recommended, please check results carefully.  You may select the offending object and/or geometry via RMB on this warning in the Messages window."
+    ]
+   ]
+  ], 
+  [
+   5.061397233747536, 
+   250, 
+   "SolveFailed", 
+   [
+    [
+     "Warning", 
+     "Probe is displaying an unconverged solution"
+    ], 
+    [
+     "Warning", 
+     "Probe is displaying an unconverged solution"
+    ], 
+    [
+     "Error", 
+     "An unknown error occurred during solution.  Check the Solver Output on the Solution Information object for possible causes."
+    ], 
+    [
+     "Warning", 
+     "Although the solution failed to solve completely at all time points, partial results at some points have been able to be solved.  Refer to Troubleshooting in the Help System for more details."
+    ], 
+    [
+     "Warning", 
+     "The solution failed to solve completely at all time points. Restart points are available to continue the analysis. "
+    ], 
+    [
+     "Warning", 
+     "The unconverged solution (identified as Substep 999999) is output for analysis debug purposes. Results at this time should not be used for any other purpose."
+    ], 
+    [
+     "Warning", 
+     "An unknown error occurred during solution.  Check the Solver Output on the Solution Information object for possible causes."
+    ], 
+    [
+     "Warning", 
+     "The reference convergence value may be less than the threshold, you can overwrite the minimum reference value by specifying it under the nonlinear controls of analysis settings."
+    ], 
+    [
+     "Warning", 
+     "One or more MPC or Lagrange Multiplier formulation based contact regions or remote boundary conditions may have conflicts with other applied boundary conditions or other contact or symmetry regions. This may reduce solution accuracy. For MPC based remote points, setting the relaxation method may help eliminate overconstraint. Tip: You may graphical"
+    ], 
+    [
+     "Warning", 
+     "Two or more remote boundary conditions are sharing a common face, edge, or vertex.   This behavior can cause solver overconstraint and is not recommended, please check results carefully.  You may select the offending object and/or geometry via RMB on this warning in the Messages window."
+    ]
+   ]
+  ]
+ ], 
+ "stabilised": [
+  "Constant", 
+  1.0000000000000001e-05
+ ], 
+ "state": "Solved", 
+ "tube_nodes": 9456, 
+ "normals_out_in": [
+  9408, 
+  0
+ ], 
+ "active": [
+  [
+   "Remote Displacement 2", 
+   true, 
+   true, 
+   true, 
+   true, 
+   true
+  ], 
+  [
+   "Remote Displacement 4", 
+   false, 
+   false, 
+   true, 
+   true, 
+   true
+  ]
+ ], 
+ "z_free_mm": [
+  [
+   -0.028912958333333332, 
+   -0.038013037499999992
+  ], 
+  [
+   -0.038013037499999992, 
+   -0.017620254166666672
+  ]
+ ], 
+ "axial_ring_from_end_mm": 7.197254714506052, 
+ "ok": false, 
+ "contact_state": "FullyDefined", 
+ "cfg": {
+  "fine_steps": 100, 
+  "Pu_over_Py_test": 0.76000000000000001, 
+  "OD_mm": 50.8606, 
+  "tag": "SMI79_C3_rol", 
+  "fy_MPa": 248.52, 
+  "bow_before_mm": 0.0, 
+  "Ri_mm": 24.5697, 
+  "bow_mm": -0.013100000000000001, 
+  "max_retries": 2, 
+  "mid_size_mm": 3.1787875, 
+  "bow_wanted_mm": 0.43269999999999997, 
+  "Rref_mm": 25.0, 
+  "target_mm": 1.7, 
+  "travel_mm": 6.373202233747536, 
+  "n_around": 48, 
+  "L_mm": 1081.79, 
+  "shorten_mm": 1.3314301, 
+  "zone_D": 2.5, 
+  "support": "rollers", 
+  "indenter_size_mm": 2.663052539233333, 
+  "contact_off": true, 
+  "z_free_mm": -0.028912958333333332, 
+  "indenter_R_mm": 5.08606, 
+  "steel": "TEST_NEAR_FLAT", 
+  "t_mm": 0.86060000000000003, 
+  "E_MPa": 210000.0, 
+  "end_size_mm": 7.197254716981131, 
+  "align_tol": 0.20000000000000001, 
+  "mu": 0.20000000000000001
+ }, 
+ "elements": 9752, 
+ "n_bottom": 197, 
+ "tries": [
+  [
+   6.373202233747536, 
+   2.27035, 
+   768.65538024902344
+  ], 
+  [
+   5.061397233747536, 
+   1.4295600000000002, 
+   1283.8098831176758
+  ]
+ ], 
+ "messages": [
+  [
+   "Warning", 
+   "The stabilization force and/or moment is large compared to the internal force and/or moment. Please check your results carefully."
+  ], 
+  [
+   "Warning", 
+   "The reference convergence value may be less than the threshold, you can overwrite the minimum reference value by specifying it under the nonlinear controls of analysis settings."
+  ], 
+  [
+   "Warning", 
+   "One or more MPC or Lagrange Multiplier formulation based contact regions or remote boundary conditions may have conflicts with other applied boundary conditions or other contact or symmetry regions. This may reduce solution accuracy. For MPC based remote points, setting the relaxation method may help eliminate overconstraint. Tip: You may graphical"
+  ], 
+  [
+   "Warning", 
+   "Two or more remote boundary conditions are sharing a common face, edge, or vertex.   This behavior can cause solver overconstraint and is not recommended, please check results carefully.  You may select the offending object and/or geometry via RMB on this warning in the Messages window."
+  ]
+ ], 
+ "quads": 9408, 
+ "mesh_line_error": {
+  "z_mm": 1.3058693902223694e-08, 
+  "angle_deg": 0.01703514500540404
+ }, 
+ "steps": [
+  "meshed @4s", 
+  "mesh checked @5s", 
+  "setup done @13s", 
+  "try 1 travel 6.373 dent 2.270 @782s", 
+  "failed, repeated with 250 steps @1500s", 
+  "failed, repeated with stabilisation @2839s", 
+  "try 4 travel 5.061 dent 1.430 @4123s"
+ ], 
+ "support_methods": [
+  "Activate", 
+  "GetActivateAtLoadStep", 
+  "GetActivateAtLoadStepBC", 
+  "GetComponentActivateAtLoadStep", 
+  "GetComponentActivateAtLoadStepBC", 
+  "SetActivateAtLoadStep", 
+  "SetActivateAtLoadStepBC", 
+  "SetComponentActivateAtLoadStep", 
+  "SetComponentActivateAtLoadStepBC"
+ ], 
+ "bow_added_mm": [
+  0.58085000000000009, 
+  0.27374000000000004
+ ], 
+ "states_after": [
+  [
+   "Analysis Settings", 
+   "FullyDefined"
+  ], 
+  [
+   "Remote Displacement", 
+   "FullyDefined"
+  ], 
+  [
+   "Remote Displacement 2", 
+   "FullyDefined"
+  ], 
+  [
+   "Remote Displacement 3", 
+   "FullyDefined"
+  ], 
+  [
+   "Remote Displacement 4", 
+   "FullyDefined"
+  ], 
+  [
+   "Contact Step Control", 
+   "FullyDefined"
+  ], 
+  [
+   "Solution", 
+   "NotSolved"
+  ], 
+  [
+   "Solution Information", 
+   "NotSolved"
+  ], 
+  [
+   "Directional Deformation", 
+   "NotSolved"
+  ], 
+  [
+   "Directional Deformation 2", 
+   "NotSolved"
+  ], 
+  [
+   "Directional Deformation 3", 
+   "NotSolved"
+  ], 
+  [
+   "Directional Deformation 4", 
+   "NotSolved"
+  ], 
+  [
+   "Directional Deformation 5", 
+   "NotSolved"
+  ], 
+  [
+   "Directional Deformation 6", 
+   "NotSolved"
+  ], 
+  [
+   "Equivalent Plastic Strain", 
+   "NotSolved"
+  ], 
+  [
+   "Force Reaction", 
+   "NotSolved"
+  ], 
+  [
+   "Force Reaction 2", 
+   "NotSolved"
+  ], 
+  [
+   "Force Reaction 3", 
+   "NotSolved"
+  ], 
+  [
+   "Connection Group", 
+   "FullyDefined"
+  ], 
+  [
+   "BOTTOM_LINE", 
+   "FullyDefined"
+  ], 
+  [
+   "Z_NODE", 
+   "FullyDefined"
+  ], 
+  [
+   "TOP_A", 
+   "FullyDefined"
+  ], 
+  [
+   "TOP_B", 
+   "FullyDefined"
+  ], 
+  [
+   "END0", 
+   "FullyDefined"
+  ], 
+  [
+   "END1", 
+   "FullyDefined"
+  ], 
+  [
+   "END2", 
+   "FullyDefined"
+  ], 
+  [
+   "END_A", 
+   "Meshed"
+  ], 
+  [
+   "END_B", 
+   "Meshed"
+  ], 
+  [
+   "MID", 
+   "Meshed"
+  ], 
+  [
+   "SYS\\INDENTER", 
+   "FullyDefined"
+  ]
+ ], 
+ "bodies": [
+  "END_A", 
+  "END_B", 
+  "MID", 
+  "INDENTER"
+ ], 
+ "nodes": 9811, 
+ "ns_log": [
+  [
+   "BOTTOM_LINE", 
+   195, 
+   195, 
+   0, 
+   0
+  ], 
+  [
+   "Z_NODE", 
+   1, 
+   1, 
+   0, 
+   0
+  ], 
+  [
+   "TOP_A", 
+   81, 
+   81, 
+   0, 
+   0
+  ], 
+  [
+   "TOP_B", 
+   81, 
+   81, 
+   0, 
+   0
+  ]
+ ], 
+ "tube_edges": 4
+}

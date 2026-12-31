@@ -1,0 +1,49 @@
+{
+ "tag": "MAT_Bx",
+ "OD_mm": 267.4,
+ "t_mm": 9.3,
+ "Ri_mm": 124.39999999999999,
+ "Rref_mm": 129.04999999999998,
+ "L_mm": 920.0,
+ "bow_mm": 0.92,
+ "E_MPa": 205000.0,
+ "fy_MPa": 298.0,
+ "check_MPa": 298.0,
+ "steel": "TEST_POINTS",
+ "curve": [
+  [
+   0,
+   0.01,
+   0.1370187716434513
+  ],
+  [
+   298.0,
+   299.0,
+   562.3499999999999
+  ]
+ ],
+ "ends": "fixed",
+ "zone_D": 1.6267763649962603,
+ "mid_size_mm": 5.0,
+ "end_size_mm": 5.0,
+ "n_around": 160,
+ "indenter_R_mm": 26.74,
+ "indenter_size_mm": 10,
+ "mu": 0.2,
+ "target_mm": 1,
+ "coarse_to_mm": 0.46,
+ "shorten_mm": 50.6,
+ "fine_steps": 130,
+ "offset_sign": 1,
+ "yield_only": true,
+ "cases": [
+  {
+   "id": "MATX_D4H20-C90B",
+   "dc": 0.4301075268817204,
+   "s": -1.6828721017202695,
+   "phi": 0,
+   "Lc": 0.07479431563201197,
+   "width": 90.0
+  }
+ ]
+}

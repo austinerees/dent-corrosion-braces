@@ -1,0 +1,10 @@
+id,source,D_mid_mm,t_mm,L_mm,E_MPa,fy_MPa,dent_mm,bow_mm,Pu_over_Py_test,basis
+CHO_B1,Cho 1987,49.66,1.2,1400.0,212000,516.0,3.0789,3.22,0.4462,measured dimensions
+CHO_C2,Cho 1987,49.69,1.22,1000.0,212000,463.0,10.3852,14.9,0.2586,measured dimensions
+CHO_D2,Cho 1987,49.77,1.21,1000.0,212000,504.0,6.2213,5.8,0.4614,measured dimensions
+CHO_D3,Cho 1987,49.7,1.21,1400.0,212000,509.0,5.3179,7.7,0.3764,measured dimensions
+CHO_F2,Cho 1987,48.87,2.03,1000.0,212000,446.0,2.1014,1.4,0.777,measured dimensions
+CHO_G1,Cho 1987,48.91,2.04,1000.0,212000,450.0,1.7119,1.6,0.8188,measured dimensions
+SMI79_A3,Smith 1979 via Cho,50.0,1.7123,1734.38,210000,242.21,2.4,9.5391,0.48,dimensionless data; D set to 50 mm
+SMI79_B3,Smith 1979 via Cho,50.0,1.1062,1388.06,210000,194.26,4.1,6.9403,0.52,dimensionless data; D set to 50 mm
+SMI79_C3,Smith 1979 via Cho,50.0,0.8606,1081.79,210000,248.52,1.7,0.4327,0.76,dimensionless data; D set to 50 mm

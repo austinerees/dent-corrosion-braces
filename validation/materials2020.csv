@@ -1,0 +1,7 @@
+specimen,D_mm,t_mm,L_mm,fy_MPa,fu_MPa,depth_mm,height_mm,angle_deg,Pyield_test_kN,use
+D0H0-C0A,165.2,7.1,600,288,465,0,0,0,1043,reference
+D3H60-C90A,165.2,7.1,600,288,465,3,60,90,955,validation
+D3H60-C180A,165.2,7.1,600,288,465,3,60,180,865,validation
+D0H0-C0B,267.4,9.3,920,298,489,0,0,0,2388,reference
+D4H20-C90B,267.4,9.3,920,298,489,4,20,90,2289,validation
+D4H20-C180B,267.4,9.3,920,298,489,4,20,180,2200,validation

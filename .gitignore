@@ -1,0 +1,10 @@
+*.rst
+*.esav
+*.osav
+*.r0*
+*.rdb
+*.full
+*.mechdb
+*_files/
+__pycache__/
+*.asv

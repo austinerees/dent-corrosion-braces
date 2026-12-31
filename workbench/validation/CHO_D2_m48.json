@@ -1,0 +1,345 @@
+{
+ "ok": true, 
+ "bodies": [
+  "END_A", 
+  "END_B", 
+  "MID", 
+  "INDENTER"
+ ], 
+ "cfg": {
+  "fine_steps": 60, 
+  "Pu_over_Py_test": 0.46139999999999998, 
+  "bow_table_mm": 5.8, 
+  "OD_mm": 50.980000000000004, 
+  "tag": "CHO_D2_m48", 
+  "fy_MPa": 504.0, 
+  "dent_tol": 0.01, 
+  "Ri_mm": 24.28, 
+  "bow_mm": 5.2244, 
+  "mid_size_mm": 3.1862500000000002, 
+  "Rref_mm": 24.885, 
+  "target_mm": 6.143, 
+  "travel_mm": 8.949999999999999, 
+  "n_around": 48, 
+  "L_mm": 1000.0, 
+  "shorten_mm": 3.803774, 
+  "zone_D": 2.5, 
+  "indenter_size_mm": 2.669, 
+  "indenter_R_mm": 5.098000000000001, 
+  "steel": "TEST_NEAR_FLAT", 
+  "t_mm": 1.21, 
+  "E_MPa": 212000.0, 
+  "end_size_mm": 7.214099999999999, 
+  "align_tol": 0.20000000000000001, 
+  "mu": 0.20000000000000001
+ }, 
+ "dent_over_target": 1.0036464268272831, 
+ "travel_mm": 8.949999999999999, 
+ "elements": 9181, 
+ "quads": 8832, 
+ "nodes": 9241, 
+ "ns_log": [
+  [
+   "BOTTOM_LINE", 
+   183, 
+   183, 
+   0, 
+   0
+  ], 
+  [
+   "Z_NODE", 
+   1, 
+   1, 
+   0, 
+   0
+  ], 
+  [
+   "TOP_A", 
+   75, 
+   75, 
+   0, 
+   0
+  ], 
+  [
+   "TOP_B", 
+   75, 
+   75, 
+   0, 
+   0
+  ]
+ ], 
+ "contact_state": "FullyDefined", 
+ "asymmetry_mm": 0.0044999999999997299, 
+ "tries": [
+  [
+   8.949999999999999, 
+   6.1654, 
+   579.32228851318359
+  ]
+ ], 
+ "state": "Solved", 
+ "nodes_before_merge": 9241, 
+ "support_methods": [
+  "Activate", 
+  "GetActivateAtLoadStep", 
+  "GetActivateAtLoadStepBC", 
+  "GetComponentActivateAtLoadStep", 
+  "GetComponentActivateAtLoadStepBC", 
+  "SetActivateAtLoadStep", 
+  "SetActivateAtLoadStepBC", 
+  "SetComponentActivateAtLoadStep", 
+  "SetComponentActivateAtLoadStepBC", 
+  "Activate", 
+  "GetActivateAtLoadStep", 
+  "GetActivateAtLoadStepBC", 
+  "GetComponentActivateAtLoadStep", 
+  "GetComponentActivateAtLoadStepBC", 
+  "SetActivateAtLoadStep", 
+  "SetActivateAtLoadStepBC", 
+  "SetComponentActivateAtLoadStep", 
+  "SetComponentActivateAtLoadStepBC"
+ ], 
+ "permanent_dent_mm": 6.1654, 
+ "normals_out_in": [
+  8832, 
+  0
+ ], 
+ "triangles": 0, 
+ "final_over_peak": 0.50802311435859149, 
+ "mesh_line_error": {
+  "z_mm": 0.070622907601415957, 
+  "angle_deg": 0.037496816598343585
+ }, 
+ "n_bottom": 185, 
+ "active": [
+  [
+   "Nodal Displacement", 
+   true, 
+   true, 
+   false
+  ], 
+  [
+   "Nodal Displacement 2", 
+   true, 
+   true, 
+   false
+  ], 
+  [
+   "Nodal Displacement 3", 
+   true, 
+   true, 
+   false
+  ], 
+  [
+   "Nodal Displacement 4", 
+   true, 
+   true, 
+   false
+  ], 
+  [
+   "Remote Displacement 2", 
+   false, 
+   false, 
+   true
+  ], 
+  [
+   "Remote Displacement 3", 
+   false, 
+   false, 
+   true
+  ]
+ ], 
+ "indenter_force_Y_t1": "-8133.8244642047721 [N]", 
+ "indenter_force_Y_t2": "0 [N]", 
+ "restart_settings": [
+  "Manual", 
+  "All", 
+  "Last", 
+  "Yes"
+ ], 
+ "shape": {
+  "end": {
+   "diameter_change_mm": -7.1386, 
+   "bottom_line_move_mm": -23.485, 
+   "bottom_line_move_at_s_over_D": -4.5733000229753404e-14, 
+   "diameter_change_at_s_over_D": -4.5733000229753404e-14
+  }, 
+  "peak": {
+   "diameter_change_mm": -1.0538000000000007, 
+   "bottom_line_move_mm": -6.175800000000001, 
+   "bottom_line_move_at_s_over_D": -4.5733000229753404e-14, 
+   "diameter_change_at_s_over_D": -4.5733000229753404e-14
+  }
+ }, 
+ "peak_over_Py": 0.42939155550136809, 
+ "messages": [
+  [
+   "Warning", 
+   "Large deformation effects are active which may have invalidated some of your applied supports such as displacement, cylindrical, frictionless, or compression only.  Refer to Troubleshooting in the Help System for more details."
+  ], 
+  [
+   "Error", 
+   "An unknown error occurred during solution.  Check the Solver Output on the Solution Information object for possible causes."
+  ], 
+  [
+   "Warning", 
+   "The reference convergence value may be less than the threshold, you can overwrite the minimum reference value by specifying it under the nonlinear controls of analysis settings."
+  ], 
+  [
+   "Warning", 
+   "One or more MPC or Lagrange Multiplier formulation based contact regions or remote boundary conditions may have conflicts with other applied boundary conditions or other contact or symmetry regions. This may reduce solution accuracy. For MPC based remote points, setting the relaxation method may help eliminate overconstraint. Tip: You may graphical"
+  ], 
+  [
+   "Warning", 
+   "Prime Quad Mesher was disabled on some bodies due to scoping of unsupported controls. See User Guide for more details."
+  ], 
+  [
+   "Warning", 
+   "Prime Quad Mesher was disabled on some bodies due to scoping of unsupported controls. See User Guide for more details."
+  ]
+ ], 
+ "peak_kN": 40.943684259919749, 
+ "states_after": [
+  [
+   "Analysis Settings", 
+   "FullyDefined"
+  ], 
+  [
+   "Nodal Displacement", 
+   "FullyDefined"
+  ], 
+  [
+   "Nodal Displacement 2", 
+   "FullyDefined"
+  ], 
+  [
+   "Nodal Displacement 3", 
+   "FullyDefined"
+  ], 
+  [
+   "Nodal Displacement 4", 
+   "FullyDefined"
+  ], 
+  [
+   "Remote Displacement", 
+   "FullyDefined"
+  ], 
+  [
+   "Remote Displacement 2", 
+   "FullyDefined"
+  ], 
+  [
+   "Remote Displacement 3", 
+   "FullyDefined"
+  ], 
+  [
+   "Solution", 
+   "NotSolved"
+  ], 
+  [
+   "Solution Information", 
+   "NotSolved"
+  ], 
+  [
+   "Directional Deformation", 
+   "NotSolved"
+  ], 
+  [
+   "Directional Deformation 2", 
+   "NotSolved"
+  ], 
+  [
+   "Directional Deformation 3", 
+   "NotSolved"
+  ], 
+  [
+   "Directional Deformation 4", 
+   "NotSolved"
+  ], 
+  [
+   "Directional Deformation 5", 
+   "NotSolved"
+  ], 
+  [
+   "Directional Deformation 6", 
+   "NotSolved"
+  ], 
+  [
+   "Equivalent Plastic Strain", 
+   "NotSolved"
+  ], 
+  [
+   "Force Reaction", 
+   "NotSolved"
+  ], 
+  [
+   "Force Reaction 2", 
+   "NotSolved"
+  ], 
+  [
+   "Force Reaction 3", 
+   "NotSolved"
+  ], 
+  [
+   "Connection Group", 
+   "FullyDefined"
+  ], 
+  [
+   "BOTTOM_LINE", 
+   "FullyDefined"
+  ], 
+  [
+   "Z_NODE", 
+   "FullyDefined"
+  ], 
+  [
+   "TOP_A", 
+   "FullyDefined"
+  ], 
+  [
+   "TOP_B", 
+   "FullyDefined"
+  ], 
+  [
+   "END0", 
+   "FullyDefined"
+  ], 
+  [
+   "END1", 
+   "FullyDefined"
+  ], 
+  [
+   "END_A", 
+   "Meshed"
+  ], 
+  [
+   "END_B", 
+   "Meshed"
+  ], 
+  [
+   "MID", 
+   "Meshed"
+  ], 
+  [
+   "SYS\\INDENTER", 
+   "FullyDefined"
+  ]
+ ], 
+ "peak_shortening_mm": 1.5223020529166622, 
+ "tube_nodes": 8880, 
+ "max_disp_mm": 8.8727, 
+ "peak_plastic_strain": "0.24350681840818436 [m m^-1]", 
+ "mirror_gap_mm": 7.3960026991670702e-06, 
+ "tube_edges": 4, 
+ "force_balance_pct": 6.8557061113317514e-07, 
+ "cases": [], 
+ "steps": [
+  "meshed @4s", 
+  "mesh checked @5s", 
+  "setup done @13s", 
+  "try 1 travel 8.950 dent 6.165 @592s", 
+  "base case read @693s", 
+  "exported @701s"
+ ], 
+ "case_ok": true
+}

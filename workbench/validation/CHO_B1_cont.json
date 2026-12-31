@@ -1,0 +1,376 @@
+{
+ "ok": false, 
+ "bodies": [
+  "END_A", 
+  "END_B", 
+  "MID", 
+  "INDENTER"
+ ], 
+ "cfg": {
+  "fine_steps": 60, 
+  "Pu_over_Py_test": 0.44619999999999999, 
+  "bow_table_mm": 3.22, 
+  "OD_mm": 50.86, 
+  "tag": "CHO_B1_cont", 
+  "fy_MPa": 516.0, 
+  "Ri_mm": 24.229999999999997, 
+  "bow_mm": 3.0089, 
+  "mid_size_mm": 3.17875, 
+  "Rref_mm": 24.83, 
+  "target_mm": 3.0789, 
+  "travel_mm": 4.912, 
+  "n_around": 48, 
+  "L_mm": 1400.0, 
+  "shorten_mm": 5.452075, 
+  "zone_D": 2.5, 
+  "indenter_size_mm": 2.6630211233333334, 
+  "indenter_R_mm": 5.086, 
+  "steel": "TEST_NEAR_FLAT", 
+  "t_mm": 1.2, 
+  "E_MPa": 212000.0, 
+  "end_size_mm": 7.197169811320754, 
+  "align_tol": 0.20000000000000001, 
+  "mu": 0.20000000000000001
+ }, 
+ "dent_over_target": 0.9936665692292701, 
+ "travel_mm": 4.912, 
+ "failed_solves": [
+  [
+   4.912, 
+   60, 
+   "SolveFailed", 
+   [
+    [
+     "Warning", 
+     "Although the solution failed to solve completely at all time points, partial results at some points have been able to be solved.  Refer to Troubleshooting in the Help System for more details."
+    ], 
+    [
+     "Warning", 
+     "The solution failed to solve completely at all time points. Restart points are available to continue the analysis. "
+    ], 
+    [
+     "Warning", 
+     "The unconverged solution (identified as Substep 999999) is output for analysis debug purposes. Results at this time should not be used for any other purpose."
+    ], 
+    [
+     "Warning", 
+     "Large deformation effects are active which may have invalidated some of your applied supports such as displacement, cylindrical, frictionless, or compression only.  Refer to Troubleshooting in the Help System for more details."
+    ], 
+    [
+     "Warning", 
+     "An unknown error occurred during solution.  Check the Solver Output on the Solution Information object for possible causes."
+    ], 
+    [
+     "Warning", 
+     "Contact status has experienced an abrupt change.  Check results carefully for possible contact separation."
+    ], 
+    [
+     "Warning", 
+     "The reference convergence value may be less than the threshold, you can overwrite the minimum reference value by specifying it under the nonlinear controls of analysis settings."
+    ], 
+    [
+     "Warning", 
+     "One or more MPC or Lagrange Multiplier formulation based contact regions or remote boundary conditions may have conflicts with other applied boundary conditions or other contact or symmetry regions. This may reduce solution accuracy. For MPC based remote points, setting the relaxation method may help eliminate overconstraint. Tip: You may graphical"
+    ], 
+    [
+     "Warning", 
+     "Prime Quad Mesher was disabled on some bodies due to scoping of unsupported controls. See User Guide for more details."
+    ], 
+    [
+     "Warning", 
+     "Prime Quad Mesher was disabled on some bodies due to scoping of unsupported controls. See User Guide for more details."
+    ]
+   ]
+  ]
+ ], 
+ "elements": 11869, 
+ "quads": 11520, 
+ "nodes": 11929, 
+ "ns_log": [
+  [
+   "BOTTOM_LINE", 
+   239, 
+   239, 
+   0, 
+   0
+  ], 
+  [
+   "Z_NODE", 
+   1, 
+   1, 
+   0, 
+   0
+  ], 
+  [
+   "TOP_A", 
+   103, 
+   103, 
+   0, 
+   0
+  ], 
+  [
+   "TOP_B", 
+   103, 
+   103, 
+   0, 
+   0
+  ]
+ ], 
+ "contact_state": "FullyDefined", 
+ "asymmetry_mm": 0.036400000000000016, 
+ "tries": [
+  [
+   4.912, 
+   3.0593999999999997, 
+   873.24613189697266
+  ]
+ ], 
+ "state": "Solved", 
+ "nodes_before_merge": 11929, 
+ "support_methods": [
+  "Activate", 
+  "GetActivateAtLoadStep", 
+  "GetActivateAtLoadStepBC", 
+  "GetComponentActivateAtLoadStep", 
+  "GetComponentActivateAtLoadStepBC", 
+  "SetActivateAtLoadStep", 
+  "SetActivateAtLoadStepBC", 
+  "SetComponentActivateAtLoadStep", 
+  "SetComponentActivateAtLoadStepBC", 
+  "Activate", 
+  "GetActivateAtLoadStep", 
+  "GetActivateAtLoadStepBC", 
+  "GetComponentActivateAtLoadStep", 
+  "GetComponentActivateAtLoadStepBC", 
+  "SetActivateAtLoadStep", 
+  "SetActivateAtLoadStepBC", 
+  "SetComponentActivateAtLoadStep", 
+  "SetComponentActivateAtLoadStepBC"
+ ], 
+ "permanent_dent_mm": 3.0593999999999997, 
+ "normals_out_in": [
+  11520, 
+  0
+ ], 
+ "triangles": 0, 
+ "final_over_peak": 0.37308618611567007, 
+ "mesh_line_error": {
+  "z_mm": 7.7350181489997127e-05, 
+  "angle_deg": 0.0319537578368978
+ }, 
+ "n_bottom": 241, 
+ "active": [
+  [
+   "Nodal Displacement", 
+   true, 
+   true, 
+   false
+  ], 
+  [
+   "Nodal Displacement 2", 
+   true, 
+   true, 
+   false
+  ], 
+  [
+   "Nodal Displacement 3", 
+   true, 
+   true, 
+   false
+  ], 
+  [
+   "Nodal Displacement 4", 
+   true, 
+   true, 
+   false
+  ], 
+  [
+   "Remote Displacement 2", 
+   false, 
+   false, 
+   true
+  ], 
+  [
+   "Remote Displacement 3", 
+   false, 
+   false, 
+   true
+  ]
+ ], 
+ "indenter_force_Y_t1": "-5150.2848012998375 [N]", 
+ "indenter_force_Y_t2": "0 [N]", 
+ "shape": {
+  "end": {
+   "diameter_change_mm": -9.407600000000002, 
+   "bottom_line_move_mm": -42.85, 
+   "bottom_line_move_at_s_over_D": -2.1829001663884319e-15, 
+   "diameter_change_at_s_over_D": -2.1829001663884319e-15
+  }, 
+  "peak": {
+   "diameter_change_mm": -0.69459999999999944, 
+   "bottom_line_move_mm": -10.738, 
+   "bottom_line_move_at_s_over_D": -0.062501519922037382, 
+   "diameter_change_at_s_over_D": -2.1829001663884319e-15
+  }
+ }, 
+ "peak_over_Py": 0.43822780009691026, 
+ "messages": [
+  [
+   "Warning", 
+   "Large deformation effects are active which may have invalidated some of your applied supports such as displacement, cylindrical, frictionless, or compression only.  Refer to Troubleshooting in the Help System for more details."
+  ], 
+  [
+   "Warning", 
+   "The reference convergence value may be less than the threshold, you can overwrite the minimum reference value by specifying it under the nonlinear controls of analysis settings."
+  ], 
+  [
+   "Warning", 
+   "One or more MPC or Lagrange Multiplier formulation based contact regions or remote boundary conditions may have conflicts with other applied boundary conditions or other contact or symmetry regions. This may reduce solution accuracy. For MPC based remote points, setting the relaxation method may help eliminate overconstraint. Tip: You may graphical"
+  ]
+ ], 
+ "peak_kN": 42.333820134386194, 
+ "states_after": [
+  [
+   "Analysis Settings", 
+   "FullyDefined"
+  ], 
+  [
+   "Nodal Displacement", 
+   "FullyDefined"
+  ], 
+  [
+   "Nodal Displacement 2", 
+   "FullyDefined"
+  ], 
+  [
+   "Nodal Displacement 3", 
+   "FullyDefined"
+  ], 
+  [
+   "Nodal Displacement 4", 
+   "FullyDefined"
+  ], 
+  [
+   "Remote Displacement", 
+   "FullyDefined"
+  ], 
+  [
+   "Remote Displacement 2", 
+   "FullyDefined"
+  ], 
+  [
+   "Remote Displacement 3", 
+   "FullyDefined"
+  ], 
+  [
+   "Solution", 
+   "NotSolved"
+  ], 
+  [
+   "Solution Information", 
+   "NotSolved"
+  ], 
+  [
+   "Directional Deformation", 
+   "NotSolved"
+  ], 
+  [
+   "Directional Deformation 2", 
+   "NotSolved"
+  ], 
+  [
+   "Directional Deformation 3", 
+   "NotSolved"
+  ], 
+  [
+   "Directional Deformation 4", 
+   "NotSolved"
+  ], 
+  [
+   "Directional Deformation 5", 
+   "NotSolved"
+  ], 
+  [
+   "Directional Deformation 6", 
+   "NotSolved"
+  ], 
+  [
+   "Equivalent Plastic Strain", 
+   "NotSolved"
+  ], 
+  [
+   "Force Reaction", 
+   "NotSolved"
+  ], 
+  [
+   "Force Reaction 2", 
+   "NotSolved"
+  ], 
+  [
+   "Force Reaction 3", 
+   "NotSolved"
+  ], 
+  [
+   "Connection Group", 
+   "FullyDefined"
+  ], 
+  [
+   "BOTTOM_LINE", 
+   "FullyDefined"
+  ], 
+  [
+   "Z_NODE", 
+   "FullyDefined"
+  ], 
+  [
+   "TOP_A", 
+   "FullyDefined"
+  ], 
+  [
+   "TOP_B", 
+   "FullyDefined"
+  ], 
+  [
+   "END0", 
+   "FullyDefined"
+  ], 
+  [
+   "END1", 
+   "FullyDefined"
+  ], 
+  [
+   "END_A", 
+   "Meshed"
+  ], 
+  [
+   "END_B", 
+   "Meshed"
+  ], 
+  [
+   "MID", 
+   "Meshed"
+  ], 
+  [
+   "SYS\\INDENTER", 
+   "FullyDefined"
+  ]
+ ], 
+ "peak_shortening_mm": 1.8900526666667103, 
+ "tube_nodes": 11568, 
+ "max_disp_mm": 4.8608, 
+ "peak_plastic_strain": "0.2697194239548 [m m^-1]", 
+ "mirror_gap_mm": 3.0572759835909014e-06, 
+ "tube_edges": 4, 
+ "force_balance_pct": 7.8706169458225925e-07, 
+ "cases": [], 
+ "steps": [
+  "meshed @5s", 
+  "mesh checked @5s", 
+  "setup done @13s", 
+  "failed, repeated with 150 steps @409s", 
+  "try 2 travel 4.912 dent 3.059 @1283s", 
+  "base case read @1451s", 
+  "exported @1457s"
+ ], 
+ "case_ok": true
+}

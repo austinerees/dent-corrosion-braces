@@ -1,0 +1,39 @@
+{
+ "OD_mm": 508,
+ "t_mm": 12.7,
+ "Ri_mm": 241.3,
+ "L_mm": 10707.8279,
+ "bow_mm": 10.7078279,
+ "E_MPa": 210000,
+ "fy_MPa": 355,
+ "steel": "S355_DNV2013",
+ "check_MPa": 366.1,
+ "zone_D": 4.5,
+ "indenter_R_mm": 127,
+ "indenter_size_mm": 12,
+ "mu": 0.2,
+ "n_around": 72,
+ "mid_size_mm": 21.166666666666668,
+ "end_size_mm": 47.92133333333333,
+ "coarse_to_mm": 8.0,
+ "shorten_mm": 28.0,
+ "fine_steps": 40,
+ "tag": "MESH_m72",
+ "target_mm": 1,
+ "cases": [
+  {
+   "id": "INTACT_m72",
+   "dc": 0.0
+  },
+  {
+   "id": "D00_C50_S000_P000_m72",
+   "dc": 0.5,
+   "s": 0.0,
+   "phi": 0.0,
+   "Lc": 1.0,
+   "width": 90.0
+  }
+ ],
+ "Rref_mm": 247.65,
+ "offset_sign": 1
+}

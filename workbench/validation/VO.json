@@ -1,0 +1,403 @@
+{
+ "elasticity": "{'Shear Modulus': ['Pa', 80769230769.2308], 'Bulk Modulus': ['Pa', 175000000000.0], \"Poisson's Ratio\": ['', 0.29999999999999999], 'Temperature': ['C', 7.8886090522101181e-31], \"Young's Modulus\": ['Pa', 210000000000.0]}", 
+ "triangles": 0, 
+ "cases": [
+  {
+   "state": "Solved", 
+   "solve_s": 709.03815460205078, 
+   "peak_over_Py": 0.96528756690216588, 
+   "final_over_peak": 0.87741501174973136, 
+   "points": 24, 
+   "ok": true, 
+   "shape": {
+    "end": {
+     "diameter_change_mm": 0.33517199999999997, 
+     "bottom_line_move_mm": -11.43, 
+     "bottom_line_move_at_s_over_D": 0.0, 
+     "diameter_change_at_s_over_D": -10.336999999999998
+    }, 
+    "peak": {
+     "diameter_change_mm": 0.044859999999999997, 
+     "bottom_line_move_mm": -0.439, 
+     "bottom_line_move_at_s_over_D": 0.0, 
+     "diameter_change_at_s_over_D": -10.336999999999998
+    }
+   }, 
+   "messages": [], 
+   "curve_method": "24 of 67 points read", 
+   "total_s": 801.26641845703125, 
+   "id": "VO_t29_z0", 
+   "force_balance_pct": 2.5155787100696784e-08, 
+   "peak_kN": 202.40499374410811, 
+   "export_s": 84.093132019042969, 
+   "peak_shortening_mm": 2.3805833333333264, 
+   "case": {
+    "id": "VO_t29_z0", 
+    "dc": 0
+   }
+  }, 
+  {
+   "state": "Solved", 
+   "solve_s": 842.38599395751953, 
+   "peak_over_Py": 0.65691550974800739, 
+   "final_over_peak": 0.89751884739188692, 
+   "points": 26, 
+   "ok": true, 
+   "thickness_state": [
+    "FullyDefined", 
+    "UserDefined"
+   ], 
+   "shape": {
+    "end": {
+     "diameter_change_mm": -2.0429999999999993, 
+     "bottom_line_move_mm": -14.049000000000001, 
+     "bottom_line_move_at_s_over_D": 0.0, 
+     "diameter_change_at_s_over_D": -0.16671428571428509
+    }, 
+    "peak": {
+     "diameter_change_mm": -0.90190000000000037, 
+     "bottom_line_move_mm": -4.484, 
+     "bottom_line_move_at_s_over_D": 0.0, 
+     "diameter_change_at_s_over_D": -0.1250000000000005
+    }
+   }, 
+   "messages": [
+    [
+     "Warning", 
+     "Material Damping defined in the materials selected in the section will not be considered. Initial material damping of the element will be used if it was defined before."
+    ]
+   ], 
+   "curve_method": "26 of 67 points read", 
+   "total_s": 951.18452453613281, 
+   "membrane_offset": "0.00095 [m]", 
+   "id": "VO_t10_z750", 
+   "patch_elements": 672, 
+   "force_balance_pct": 2.0164190635048748e-05, 
+   "peak_kN": 137.74442373443426, 
+   "export_s": 100.66311645507813, 
+   "peak_shortening_mm": 2.2621666666666598, 
+   "case": {
+    "width": 114.54545454545455, 
+    "id": "VO_t10_z750", 
+    "dc": 0.65517241379310343, 
+    "phi": 0, 
+    "Lc": 1.0, 
+    "s": 0.0
+   }
+  }, 
+  {
+   "state": "Solved", 
+   "solve_s": 795.81424713134766, 
+   "peak_over_Py": 0.8359442286000448, 
+   "final_over_peak": 0.88207710413892004, 
+   "points": 24, 
+   "ok": true, 
+   "thickness_state": [
+    "FullyDefined", 
+    "UserDefined"
+   ], 
+   "shape": {
+    "end": {
+     "diameter_change_mm": -0.94599999999999973, 
+     "bottom_line_move_mm": -12.783, 
+     "bottom_line_move_at_s_over_D": 0.0, 
+     "diameter_change_at_s_over_D": 0.0
+    }, 
+    "peak": {
+     "diameter_change_mm": -0.18739999999999979, 
+     "bottom_line_move_mm": -2.61, 
+     "bottom_line_move_at_s_over_D": 0.0, 
+     "diameter_change_at_s_over_D": -0.41671428571428609
+    }
+   }, 
+   "messages": [
+    [
+     "Warning", 
+     "Material Damping defined in the materials selected in the section will not be considered. Initial material damping of the element will be used if it was defined before."
+    ]
+   ], 
+   "curve_method": "24 of 67 points read", 
+   "total_s": 888.60060119628906, 
+   "membrane_offset": "0.00044999999999999993 [m]", 
+   "id": "VO_t20_z750", 
+   "patch_elements": 672, 
+   "force_balance_pct": 4.2779773812935573e-10, 
+   "peak_kN": 175.28381402778811, 
+   "export_s": 85.380157470703125, 
+   "peak_shortening_mm": 2.3805833333333264, 
+   "case": {
+    "width": 114.54545454545455, 
+    "id": "VO_t20_z750", 
+    "dc": 0.31034482758620685, 
+    "phi": 0, 
+    "Lc": 1.0, 
+    "s": 0.0
+   }
+  }, 
+  {
+   "state": "Solved", 
+   "solve_s": 796.72499847412109, 
+   "peak_over_Py": 0.64090600971478606, 
+   "final_over_peak": 0.89475467715534285, 
+   "points": 26, 
+   "ok": true, 
+   "thickness_state": [
+    "FullyDefined", 
+    "UserDefined"
+   ], 
+   "shape": {
+    "end": {
+     "diameter_change_mm": 2.779, 
+     "bottom_line_move_mm": -12.946, 
+     "bottom_line_move_at_s_over_D": 2.833285714285714, 
+     "diameter_change_at_s_over_D": 2.916714285714285
+    }, 
+    "peak": {
+     "diameter_change_mm": -0.78780000000000028, 
+     "bottom_line_move_mm": -2.8125, 
+     "bottom_line_move_at_s_over_D": 2.75, 
+     "diameter_change_at_s_over_D": 3.0417142857142854
+    }
+   }, 
+   "messages": [
+    [
+     "Warning", 
+     "Material Damping defined in the materials selected in the section will not be considered. Initial material damping of the element will be used if it was defined before."
+    ]
+   ], 
+   "curve_method": "26 of 67 points read", 
+   "total_s": 899.54412078857422, 
+   "membrane_offset": "0.00095 [m]", 
+   "id": "VO_t10_z975", 
+   "patch_elements": 672, 
+   "force_balance_pct": 0.041533813195406895, 
+   "peak_kN": 134.38749377368728, 
+   "export_s": 94.517669677734375, 
+   "peak_shortening_mm": 2.0253333333333274, 
+   "case": {
+    "width": 114.54545454545455, 
+    "id": "VO_t10_z975", 
+    "dc": 0.65517241379310343, 
+    "phi": 0, 
+    "Lc": 1.0, 
+    "s": 3.2083333333333335
+   }
+  }, 
+  {
+   "state": "Solved", 
+   "solve_s": 714.368782043457, 
+   "peak_over_Py": 0.83872300379885723, 
+   "final_over_peak": 0.82925791875258115, 
+   "points": 25, 
+   "ok": true, 
+   "thickness_state": [
+    "FullyDefined", 
+    "UserDefined"
+   ], 
+   "shape": {
+    "end": {
+     "diameter_change_mm": 2.1346000000000007, 
+     "bottom_line_move_mm": -11.912, 
+     "bottom_line_move_at_s_over_D": 2.916714285714285, 
+     "diameter_change_at_s_over_D": 2.999999999999999
+    }, 
+    "peak": {
+     "diameter_change_mm": -0.20130000000000003, 
+     "bottom_line_move_mm": -1.8651, 
+     "bottom_line_move_at_s_over_D": 2.833285714285714, 
+     "diameter_change_at_s_over_D": 2.75
+    }
+   }, 
+   "messages": [
+    [
+     "Warning", 
+     "Material Damping defined in the materials selected in the section will not be considered. Initial material damping of the element will be used if it was defined before."
+    ]
+   ], 
+   "curve_method": "25 of 67 points read", 
+   "total_s": 814.76254272460938, 
+   "membrane_offset": "0.00044999999999999993 [m]", 
+   "id": "VO_t20_z975", 
+   "patch_elements": 672, 
+   "force_balance_pct": 0.0023529925101476393, 
+   "peak_kN": 175.86647767747846, 
+   "export_s": 92.491714477539063, 
+   "peak_shortening_mm": 2.321374999999993, 
+   "case": {
+    "width": 114.54545454545455, 
+    "id": "VO_t20_z975", 
+    "dc": 0.31034482758620685, 
+    "phi": 0, 
+    "Lc": 1.0, 
+    "s": 3.2083333333333335
+   }
+  }
+ ], 
+ "tube_nodes": 30712, 
+ "normals_out_in": [
+  30624, 
+  0
+ ], 
+ "end_nodes": [
+  88, 
+  88
+ ], 
+ "ok": true, 
+ "hardening": [
+  [
+   "Isotropic Hardening", 
+   "{'Stress': ['Pa', 343000000.0, 353500000.0, 385000000.0, 511000000.0], 'Temperature': ['C', 0.0, 0.0, 0.0, 0.0], 'Plastic Strain': ['m m^-1', 0.0, 0.050000000000000003, 0.20000000000000001, 0.80000000000000004]}"
+  ]
+ ], 
+ "cfg": {
+  "fine_steps": 60, 
+  "OD_mm": 70.0, 
+  "tag": "VO", 
+  "fy_MPa": 343.0, 
+  "check_MPa": 343.0, 
+  "Ri_mm": 32.1, 
+  "bow_mm": 1.5, 
+  "ends": "fixed", 
+  "mid_size_mm": 2.9166666666666665, 
+  "Rref_mm": 33.55, 
+  "target_mm": 1, 
+  "n_around": 88, 
+  "L_mm": 1500.0, 
+  "shorten_mm": 3.92, 
+  "coarse_to_mm": 0.36749999999999999, 
+  "zone_D": 4.5, 
+  "indenter_size_mm": 3.7, 
+  "offset_sign": 1, 
+  "cases": [
+   {
+    "id": "VO_t29_z0", 
+    "dc": 0
+   }, 
+   {
+    "width": 114.54545454545455, 
+    "id": "VO_t10_z750", 
+    "dc": 0.65517241379310343, 
+    "phi": 0, 
+    "Lc": 1.0, 
+    "s": 0.0
+   }, 
+   {
+    "width": 114.54545454545455, 
+    "id": "VO_t20_z750", 
+    "dc": 0.31034482758620685, 
+    "phi": 0, 
+    "Lc": 1.0, 
+    "s": 0.0
+   }, 
+   {
+    "width": 114.54545454545455, 
+    "id": "VO_t10_z975", 
+    "dc": 0.65517241379310343, 
+    "phi": 0, 
+    "Lc": 1.0, 
+    "s": 3.2083333333333335
+   }, 
+   {
+    "width": 114.54545454545455, 
+    "id": "VO_t20_z975", 
+    "dc": 0.31034482758620685, 
+    "phi": 0, 
+    "Lc": 1.0, 
+    "s": 3.2083333333333335
+   }
+  ], 
+  "indenter_R_mm": 7, 
+  "steel": "TEST_NEAR_FLAT", 
+  "t_mm": 2.9, 
+  "E_MPa": 210000.0, 
+  "end_size_mm": 6.60377358490566, 
+  "mu": 0.20000000000000001
+ }, 
+ "elements": 30624, 
+ "ends": "fixed", 
+ "z_ends": [
+  0.0, 
+  1.5000000000000007
+ ], 
+ "quads": 30624, 
+ "mesh_line_error": {
+  "z_mm": 0.00020626813104403691, 
+  "angle_deg": 0.019115866649395939
+ }, 
+ "steps": [
+  "meshed @7s", 
+  "mesh checked @7s", 
+  "setup done @10s", 
+  "case VO_t29_z0 @811s", 
+  "case VO_t10_z750 @1762s", 
+  "case VO_t20_z750 @2651s", 
+  "case VO_t10_z975 @3550s", 
+  "case VO_t20_z975 @4365s"
+ ], 
+ "states": [
+  [
+   "Analysis Settings", 
+   "FullyDefined"
+  ], 
+  [
+   "Remote Displacement", 
+   "FullyDefined"
+  ], 
+  [
+   "Remote Displacement 2", 
+   "FullyDefined"
+  ], 
+  [
+   "Solution", 
+   "NotSolved"
+  ], 
+  [
+   "END0", 
+   "FullyDefined"
+  ], 
+  [
+   "END1", 
+   "FullyDefined"
+  ], 
+  [
+   "RP0", 
+   "FullyDefined"
+  ], 
+  [
+   "RP1", 
+   "FullyDefined"
+  ], 
+  [
+   "END_A", 
+   "Meshed"
+  ], 
+  [
+   "MID", 
+   "Meshed"
+  ], 
+  [
+   "END_B", 
+   "Meshed"
+  ]
+ ], 
+ "fr_attrs": [
+  "ClearGeneratedData", 
+  "DataModelObjectCategory", 
+  "ExportAnimation", 
+  "GetObjectData", 
+  "GetPropertyValue", 
+  "MaximumTotal", 
+  "MaximumXAxis", 
+  "MaximumYAxis", 
+  "MaximumZAxis", 
+  "ScaleFactorValue"
+ ], 
+ "bodies": [
+  "END_A", 
+  "END_B", 
+  "MID", 
+  "INDENTER"
+ ], 
+ "nodes": 30712, 
+ "tube_edges": 4
+}
